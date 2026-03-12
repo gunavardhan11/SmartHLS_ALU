@@ -1,0 +1,245 @@
+Info: Running the following targets: hw cosim
+----------------------------------------------------------------------------
+Smart High-Level Synthesis Tool Version 2025.1
+Copyright (c) 2015-2025 Microchip Technology Inc. All Rights Reserved.
+For support, please visit https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=techsupport&redirect=true&version=latest.
+Date: Fri Feb  6 13:24:56 2026
+----------------------------------------------------------------------------
+Info: Checking for Libero license.
+Info: Libero license found.
+Info: Adding no_inline attribute to the user-specified function: ALU
+Info: Removing control-flow from loop: for.loop:alu.cpp:24:5 in function ALU
+Info: Pipelining the loop on line 24 of alu.cpp with label "for.loop:alu.cpp:24:5".
+Info: Assigning new label to the loop on line 24 of alu.cpp with label "for_loop_alu_cpp_24_5"
+Info: Done pipelining the loop on line 24 of alu.cpp with label "for_loop_alu_cpp_24_5".
+      Pipeline Initiation Interval (II) = 1; Meeting user specified II. Pipeline length = 4.
+Info: Running Allocation.
+Info: Target FPGA: MICROCHIP PolarFire.
+Info: Project type: hw_only
+Info: Clock period constraint: 10.00 ns (100.00 MHz).
+Info: Allocating memories.
+Info: Running Scheduling for function: ALU(int*, int*, ALUResult*).
+Info: Done Scheduling.
+Info: Generating RTL for function: ALU(int*, int*, ALUResult*).
+Info: Generating module declaration.
+Info: Generating module signals.
+Info: Generating pipeline for loop on line 24 of alu.cpp with label "for_loop_alu_cpp_24_5".
+      Pipeline initiation interval = 1.
+Info: Running Binding for function: ALU(int*, int*, ALUResult*).
+Info: Generating module datapath.
+Info: The pipeline 'for_loop_alu_cpp_24_5' never stalls, removing its stall logic.
+Info: Generating interconnect for top-level module.
+Info: Outputting VHDL wrapper for top-level module: ALU_top
+Info: Printing RTL to file.
+Info: Outputting top-level module: ALU_top.
+Info: Exporting IP modules.
+Info: Generating HDL+ Tcl script to be imported in SmartDesign: C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\scripts\\libero\create_hdl_plus.tcl.
+Info: Generating Co-simulation Software Wrapper
+Info: Compiling Software...
+Running ALU operations on 100 element vectors...
+Gathering inputs/outputs from software execution for ALU function call 1.
+
+Sample results (first 5 elements):
+  a[0]=75, b[0]=0 -> sum=75, product=0
+  a[1]=69, b[1]=56 -> sum=125, product=3864
+  a[2]=83, b[2]=79 -> sum=162, product=6557
+  a[3]=16, b[3]=44 -> sum=60, product=704
+  a[4]=9, b[4]=69 -> sum=78, product=621
+
+PASS
+Info: Generating Co-simulation RTL testbench
+Info: Running RTL simulation
+Reading pref.tcl
+
+# 2024.3
+
+# vmap -c
+# QuestaSim Pro Microchip Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap -c 
+# Copying C:/Users/I77500/Libero_2025p1/Libero_SoC_2025.1/Libero_SoC/QuestaSim_Pro/win64/../modelsim.ini to modelsim.ini
+#  vlib work
+#  vmap work ./work
+# QuestaSim Pro Microchip Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work ./work 
+# Modifying modelsim.ini
+#  exit
+QuestaSim Pro Microchip Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 13:26:15 on Feb 06,2026
+vlog -sv "+define+MEM_INIT_DIR="C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/rtl/mem_init/"" "+delay_mode_zero" C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/rtl/work_ALU.v cosim_tb.sv 
+-- Compiling module ALU_top
+-- Compiling module ALU_ALU
+-- Compiling module ALU_legup_mult
+-- Compiling module ALU_legup_mult_core
+-- Compiling module ALU_legup_mult_pipelined
+-- Compiling module ALU_top_tb
+-- Compiling module cosim_tb
+-- Compiling module cosim_ram_dual_port
+-- Compiling module cosim_ram_dual_port_byte_enabled
+-- Compiling module cosim_ram_dual_port_regular
+
+Top level modules:
+	cosim_tb
+End time: 13:26:15 on Feb 06,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Reading pref.tcl
+
+# 2024.3
+
+# vsim -suppress 8607 -suppress 2249 -suppress 2685 -suppress 2718 -suppress 3017 -suppress 3722 -suppress 12110 -suppress 8891 -suppress 14423 "+nowarn8891" -l transcript -c -do "set StdArithNoWarnings 1; run 1000000000000000ns; exit;" work.cosim_tb 
+# Start time: 13:26:20 on Feb 06,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# //  QuestaSim Pro Microchip Edition-64
+# //  Version 2024.3 win64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.cosim_tb(fast)
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# set StdArithNoWarnings 1
+# 1
+#  run 1000000000000000ns
+# Running SW/HW co-simulation...
+# --- ALU_top Call           0: start at cycle =           0
+# Initializing memory result at cycle =           0
+# Initializing memory b at cycle =           0
+# Initializing memory a at cycle =           0
+# --- ALU_top Call           0: finish at cycle =         106, total latency =         106
+# Storing memory contents result at cycle =         106
+# Storing memory contents b at cycle =         106
+# Storing memory contents a at cycle =         106
+#           1 /           1 function calls completed.
+# ALU_top execution time (cycles):         106
+# Number of calls:           1
+# ALU_top simulation time (cycles):         107
+# ** Note: $finish    : cosim_tb.sv(526)
+#    Time: 1175 ns  Iteration: 1  Instance: /cosim_tb
+# End time: 13:26:27 on Feb 06,2026, Elapsed time: 0:00:07
+# Errors: 0, Warnings: 0, Suppressed Warnings: 9
+Info: Verifying RTL simulation
+Running ALU operations on 100 element vectors...
+Retrieving hardware outputs from RTL simulation for ALU function call 1.
+
+Sample results (first 5 elements):
+  a[0]=75, b[0]=0 -> sum=75, product=0
+  a[1]=69, b[1]=56 -> sum=125, product=3864
+  a[2]=83, b[2]=79 -> sum=162, product=6557
+  a[3]=16, b[3]=44 -> sum=60, product=704
+  a[4]=9, b[4]=69 -> sum=78, product=621
+
+PASS
++----------------+-----------------+--------------------------+----------------------------+-----------------------+
+| Top-Level Name | Number of calls | Simulation time (cycles) | Call Latency (min/max/avg) | Call II (min/max/avg) |
++----------------+-----------------+--------------------------+----------------------------+-----------------------+
+| ALU_top        | 1               | 107                      | 106 (single call)          | N/A (single call)     |
++----------------+-----------------+--------------------------+----------------------------+-----------------------+
+Simulation time (cycles): 107
+SW/HW co-simulation: PASS
+
+Info: Running the following targets: rtl_synth
+----------------------------------------------------------------------------
+Smart High-Level Synthesis Tool Version 2025.1
+Copyright (c) 2015-2025 Microchip Technology Inc. All Rights Reserved.
+For support, please visit https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=techsupport&redirect=true&version=latest.
+Date: Fri Feb  6 13:26:57 2026
+----------------------------------------------------------------------------
+Info: Checking for Libero license.
+Info: Libero license found.
+Console Mode = TCL_BEGIN: C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\SmartHLS\SmartHLS\examples\setup_proj_libero.tcl
+
+Fetching device info...
+
+Creating new Libero project in C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/synthesis/work/
+
+Info: This version of Libero supports only the enhanced constraint flow.
+The work project was created.
+Linking constraints file:
+
+    work.sdc
+
+Linking Verilog files:
+
+    ../rtl/work_ALU.v
+
+Building design hierarchy...
+
+Reading file 'C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v'.
+Configuring synthesis tool...
+
+Saving and closing the project...
+
+The work project was closed.
+TCL_END: C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\SmartHLS\SmartHLS\examples\setup_proj_libero.tcl
+
+The Execute Script command succeeded.
+Console Mode = TCL_BEGIN: C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\SmartHLS\SmartHLS\examples\synthesize_libero.tcl
+
+Reading file 'C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v'.
+The work project was opened.
+INFO: The option "Abort flow if errors are found in SDC" is turned ON in Project Settings> Design flow page. The Synthesis tool will fail if errors are found in associated SDC files. Please uncheck the option to ignore the errors and continue running the tool
+
+Info: Active implementation is 'synthesis'
+Starting Synplify Pro ME...
+
+
+===============================================================================.
+
+
+
+Info: Global design data: 
+
+      Total globals:                       1 
+
+      Globals that cannot be demoted:      0 
+
+      Globals considered for demotion:     1 
+
+
+
+
+
+Info: List of globals considered for demotion: 
+
+    CLK    ASYN   DATA   Instance Name 
+
+    ---    ----   ----   ------------- 
+
+    70     0      0      'I_1' 
+
+
+
+Info: Demotion information: 
+
+Info: [127205381]:  CMPPF_302: Added 0 row global instances.
+
+Info: [127205382]:  CMPPF_303: Deleted 0 global instances.
+
+
+
+===============================================================================.
+
+
+
+Info: [127205590]:  BLK014: Adding interface buffers. Port processed: 442, Added buffers: 250.
+
+Synthesis completed.
+Info: Successfully wrote HDL file 'C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/synthesis/work/synthesis/ALU_top.v'
+
+TCL_END: C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\SmartHLS\SmartHLS\examples\synthesize_libero.tcl
+
+The Execute Script command succeeded.
+The work project was closed.

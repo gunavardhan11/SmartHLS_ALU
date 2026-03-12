@@ -1,0 +1,26 @@
+// ----------------------------------------------------------------------------
+// Smart High-Level Synthesis Tool Version 2025.1
+// Copyright (c) 2015-2025 Microchip Technology Inc. All Rights Reserved.
+// For support, please visit https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=techsupport&redirect=true&version=latest.
+// Date: Fri Feb  6 13:25:59 2026
+// ----------------------------------------------------------------------------
+Target FPGA: MICROCHIP PolarFire
+Project type: hw_onlyClock period constraint: 10ns
+Start Function: ALU
+state: LEGUP_0, basic block: BB_0
+   br label %BB_2, !dbg !2388, !MSB !2389, !LSB !2390, !ExtendFrom !2389, !legup.totalTime !2391
+   Transition: if (start): LEGUP_pipeline_wait_for_loop_alu_cpp_24_5_2 default: LEGUP_0
+state: LEGUP_F_ALU_BB_1_1, basic block: BB_1
+   ret void, !dbg !2392, !MSB !2389, !LSB !2390, !ExtendFrom !2389, !legup.totalTime !2391
+   Transition: default: LEGUP_0
+state: LEGUP_pipeline_wait_for_loop_alu_cpp_24_5_2, basic block: BB_2, pipeline type: loop, pipeline ID: _Z3ALUPiS_P9ALUResult_BB_2, II: 1, length: 4, trip count: 100
+   %phi = phi i32 [ 0, %BB_0 ], [ %add19, %BB_2 ], !MSB !2393, !LSB !2390, !ExtendFrom !2393, !legup.pipeline.avail_time !2390, !legup.induction_variable !2391, !legup.induction_start !2390, !legup.induction_step !2391, !legup.pipeline.start_time !2390, !legup.pipeline.stage !2390 (endState: LEGUP_pipeline_wait_for_loop_alu_cpp_24_5_2)
+   br i1 %icmp, label %BB_1, label %BB_2, !dbg !2388, !llvm.loop !2416, !MSB !2389, !LSB !2390, !ExtendFrom !2389, !legup.pipeline.avail_time !2390, !legup.maxTripCount !2422, !legup.tripCount !2422, !legup.II !2391, !legup.totalTime !2423, !legup.maxStage !2407, !legup.pipeline.start_time !2390, !legup.pipeline.stage !2390, !legup.loop_pipelined !2391, !legup.label !2424
+   Transition: if (for_loop_alu_cpp_24_5_pipeline_finish): LEGUP_F_ALU_BB_1_1 default: LEGUP_pipeline_wait_for_loop_alu_cpp_24_5_2
+
+Basic Block: BB_0, Num States: 1, Location: <alu.cpp:24>
+Basic Block: BB_1, Num States: 1, Location: <alu.cpp:28>
+Basic Block: BB_2, Num States: 4, Trip Count: 100, Iteration Latency: <4>, Total Latency: <103>, Location: <alu.cpp:24-26>
+End Function: ALU Total Latency: <107>
+--------------------------------------------------------------------------------
+

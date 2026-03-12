@@ -1,0 +1,26 @@
+// ----------------------------------------------------------------------------
+// Smart High-Level Synthesis Tool Version 2025.1
+// Copyright (c) 2015-2025 Microchip Technology Inc. All Rights Reserved.
+// For support, please visit https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=techsupport&redirect=true&version=latest.
+// Date: Fri Feb  6 13:25:59 2026
+// ----------------------------------------------------------------------------
+Target FPGA: MICROCHIP PolarFire
+Project type: hw_onlyClock period constraint: 10ns
+Start Function: ALU
+state: LEGUP_0, basic block: BB_0
+   goto: BB_2
+   Transition: if (start): LEGUP_pipeline_wait_for_loop_alu_cpp_24_5_2 default: LEGUP_0
+state: LEGUP_F_ALU_BB_1_1, basic block: BB_1
+   return void
+   Transition: default: LEGUP_0
+state: LEGUP_pipeline_wait_for_loop_alu_cpp_24_5_2, basic block: BB_2, pipeline type: loop, pipeline ID: _Z3ALUPiS_P9ALUResult_BB_2, II: 1, length: 4, trip count: 100
+   phi : i32 = (BB_0: 0, BB_2: add19) (endState: LEGUP_pipeline_wait_for_loop_alu_cpp_24_5_2)
+   branch: if (icmp): BB_1 default: BB_2
+   Transition: if (for_loop_alu_cpp_24_5_pipeline_finish): LEGUP_F_ALU_BB_1_1 default: LEGUP_pipeline_wait_for_loop_alu_cpp_24_5_2
+
+Basic Block: BB_0, Num States: 1, Location: <alu.cpp:24>
+Basic Block: BB_1, Num States: 1, Location: <alu.cpp:28>
+Basic Block: BB_2, Num States: 4, Trip Count: 100, Iteration Latency: <4>, Total Latency: <103>, Location: <alu.cpp:24-26>
+End Function: ALU Total Latency: <107>
+--------------------------------------------------------------------------------
+

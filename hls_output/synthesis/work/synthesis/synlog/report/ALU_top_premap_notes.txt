@@ -1,0 +1,15 @@
+@N: MF472 |Synthesis running in Automatic Compile Point mode
+@N: MF474 |No compile point is identified in Automatic Compile Point mode
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
+@N: FX1171 :"c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v":1121:30:1121:30|Found instance ALU_inst.legup_mult_unsigned_17_17_1_0.genblk1.legup_mult_pipelined_inst.genblk1.result_reg[1][33:0] with reset/set having higher priority than enable. Selected technology supports register with enable having higher priority than reset/set. Adding glue logic to resolve priority. 
+@N: FX1171 :"c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v":1121:30:1121:30|Found instance ALU_inst.legup_mult_unsigned_17_15_1_1.genblk1.legup_mult_pipelined_inst.genblk1.result_reg[1][31:0] with reset/set having higher priority than enable. Selected technology supports register with enable having higher priority than reset/set. Adding glue logic to resolve priority. 
+@N: FX1171 :"c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v":1121:30:1121:30|Found instance ALU_inst.legup_mult_unsigned_15_17_1_2.genblk1.legup_mult_pipelined_inst.genblk1.result_reg[1][31:0] with reset/set having higher priority than enable. Selected technology supports register with enable having higher priority than reset/set. Adding glue logic to resolve priority. 
+@N: FX1171 :"c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v":676:0:676:5|Found instance ALU_inst.for_loop_alu_cpp_24_5_epilogue with reset/set having higher priority than enable. Selected technology supports register with enable having higher priority than reset/set. Adding glue logic to resolve priority. 
+@N: FX1171 :"c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v":655:0:655:5|Found instance ALU_inst.for_loop_alu_cpp_24_5_active with reset/set having higher priority than enable. Selected technology supports register with enable having higher priority than reset/set. Adding glue logic to resolve priority. 
+@N: FX1171 :"c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v":825:0:825:5|Found instance ALU_inst.finish with reset/set having higher priority than enable. Selected technology supports register with enable having higher priority than reset/set. Adding glue logic to resolve priority. 
+@N: FP130 |Promoting Net clk on CLKINT  I_1 
+@N: FX1184 |Applying syn_allowed_resources blockrams=952,dsps=924 on top level netlist ALU_top 
+@N: FX1143 |Skipping assigning INTERNAL_VREF to iobanks, because the table of mapping from pin to iobank is not initialized.
+@N: BN225 |Writing default property annotation file C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\ALU_top.sap.

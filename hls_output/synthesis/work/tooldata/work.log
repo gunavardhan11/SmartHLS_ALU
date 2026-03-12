@@ -1,0 +1,16 @@
+Project Name: work
+Location: C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work
+Description: SmartHLS Project
+Preferred HDL Type: Verilog
+
+#-----------------------------------------------------
+                  Device Details
+#-----------------------------------------------------
+
+Part Number    : MPF300TS-1FCG1152I
+Family         : PolarFire
+Die            : MPF300TS
+Package        : fcg1152
+Speed          : -1
+Core Voltage   : 1.05
+Range          : IND

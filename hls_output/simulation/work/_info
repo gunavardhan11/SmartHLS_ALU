@@ -1,0 +1,293 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/simulation
+T_opt
+!s110 1770364584
+VRbi;gdnR4IiozO?mVDk8d2
+04 8 4 work cosim_tb fast 0
+=1-c0a5e86a8119-69859ea6-1e5-288
+R0
+!s12f OEM100
+!s12b OEM25U16 
+!s124 OEM100
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work -suppress 8607,2249,2685,2718,3017,3722,12110,8891,14423
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2024.3;79
+vALU_ALU
+Z3 2C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/rtl/work_ALU.v|cosim_tb.sv
+Z4 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z5 !s110 1770364575
+!i10b 1
+!s100 JDla4S]C?2eGWKzojX^?O2
+I2FogX[K9U9Y0dzjD5HbCR3
+S1
+R1
+Z6 w1770364559
+Z7 8C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/rtl/work_ALU.v
+Z8 FC:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/rtl/work_ALU.v
+!i122 0
+L0 254 641
+Z9 VDg1SIo80bB@j0V0VzS_@n1
+Z10 OL;L;2024.3;79
+r1
+!s85 0
+31
+Z11 !s108 1770364575.000000
+Z12 !s107 cosim_tb.sv|C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/rtl/work_ALU.v|
+Z13 !s90 -sv|+define+MEM_INIT_DIR="C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/rtl/mem_init/"|+delay_mode_zero|C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/rtl/work_ALU.v|cosim_tb.sv|
+!i113 0
+Z14 o-sv +delay_mode_zero
+Z15 !s92 -sv +define+MEM_INIT_DIR=\"C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/rtl/mem_init/\" +delay_mode_zero
+R2
+n@a@l@u_@a@l@u
+vALU_legup_mult
+R3
+R4
+R5
+!i10b 1
+!s100 jd[?;=6KFHV08hEDT_L;V2
+Iz_S_7VLVTiHTgJK<VPBTK2
+S1
+R1
+R6
+R7
+R8
+!i122 0
+L0 919 53
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2
+n@a@l@u_legup_mult
+vALU_legup_mult_core
+R3
+R4
+R5
+!i10b 1
+!s100 gj7:;@lnLd=Lf@7]h07T43
+I[A[8Fm@B8@9Y0c[GLX>zC1
+S1
+R1
+R6
+R7
+R8
+!i122 0
+L0 997 33
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2
+n@a@l@u_legup_mult_core
+vALU_legup_mult_pipelined
+R3
+R4
+R5
+!i10b 1
+!s100 WBR_7fU8K0LT`nKS^6hgS1
+IzdJ_PbOK<m9QQQ@?2^joj2
+S1
+R1
+R6
+R7
+R8
+!i122 0
+L0 1053 82
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2
+n@a@l@u_legup_mult_pipelined
+vALU_top
+R3
+R4
+R5
+!i10b 1
+!s100 [Dk6d36lfM22Wi[S=jiC_1
+I@zbfPXa_mM<I><T7N;B2X3
+S1
+R1
+R6
+R7
+R8
+!i122 0
+L0 20 232
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2
+n@a@l@u_top
+vALU_top_tb
+R3
+R4
+R5
+!i10b 1
+!s100 B<6PnGNCUB_WkH=D2ZDT@2
+IKk48]n?_[`d=dfXMe_m??2
+S1
+R1
+Z16 w1770364567
+Z17 8cosim_tb.sv
+Z18 Fcosim_tb.sv
+!i122 0
+L0 2 514
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2
+n@a@l@u_top_tb
+vcosim_ram_dual_port
+R3
+R4
+R5
+!i10b 1
+!s100 `kPSXYLWhU[;adO7TYQfj2
+I[oEoVEmnoz=<JXKcBf;RP2
+S1
+R1
+R16
+R17
+R18
+!i122 0
+L0 551 232
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2
+vcosim_ram_dual_port_byte_enabled
+R3
+R4
+R5
+!i10b 1
+!s100 =2zKBXbEaN:PChB;oUGaF3
+IWDiQXIn4gjeH2TfZPZ>hC2
+S1
+R1
+R16
+R17
+R18
+!i122 0
+L0 846 97
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2
+vcosim_ram_dual_port_regular
+R3
+R4
+R5
+!i10b 1
+!s100 o^OMa4cDiOdA`oL6m0=0:1
+IjzbOGn:8jSf_SOP1::gk:2
+S1
+R1
+R16
+R17
+R18
+!i122 0
+L0 944 100
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2
+vcosim_tb
+R3
+R4
+R5
+!i10b 1
+!s100 C3zOg;IIYeai18]K;>nH]3
+IQPPm^K2iD9hg@:9JMgk]H3
+S1
+R1
+R16
+R17
+R18
+!i122 0
+L0 516 13
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+R2

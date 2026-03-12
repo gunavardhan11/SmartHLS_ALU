@@ -1,0 +1,3301 @@
+//
+// Written by Synplify Pro 
+// Product Version "V-2023.09M-5"
+// Program "Synplify Pro", Mapper "map202309act, Build 395R"
+// Fri Feb  6 13:28:01 2026
+//
+// Source file index table:
+// Object locations will have the form <file>:<line>
+// file 0 "\c:\users\i77500\libero_2025p1\libero_soc_2025.1\libero_soc\synplify_pro\lib\generic\acg5.v "
+// file 1 "\c:\users\i77500\libero_2025p1\libero_soc_2025.1\libero_soc\synplify_pro\lib\vlog\hypermods.v "
+// file 2 "\c:\users\i77500\libero_2025p1\libero_soc_2025.1\libero_soc\synplify_pro\lib\vlog\scemi_objects.v "
+// file 3 "\c:\users\i77500\libero_2025p1\libero_soc_2025.1\libero_soc\synplify_pro\lib\vlog\scemi_pipes.svh "
+// file 4 "\c:\users\i77500\hls_pedro\tests\alu\work\hls_output\synthesis\work\component\syn_comps.v "
+// file 5 "\c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v "
+// file 6 "\c:\users\i77500\libero_2025p1\libero_soc_2025.1\libero_soc\synplify_pro\lib\nlconst.dat "
+// file 7 "\c:\users\i77500\hls_pedro\tests\alu\work\hls_output\synthesis\work\designer\alu_top\synthesis.fdc "
+// file 8 "\c:/users/i77500/hls_pedro/tests/alu/work/hls_output/synthesis/work/designer/alu_top/synthesis.fdc "
+
+`timescale 100 ps/100 ps
+module ALU_legup_mult_pipelined_17s_17s_34s_1s_UNSIGNED_0s_1s (
+  a_read_data_a,
+  b_read_data_a,
+  legup_mult_unsigned_17_17_1_0_result,
+  clk,
+  N_232_i,
+  reset_i
+)
+;
+input [16:0] a_read_data_a ;
+input [16:0] b_read_data_a ;
+output [31:0] legup_mult_unsigned_17_17_1_0_result ;
+input clk ;
+input N_232_i ;
+input reset_i ;
+wire clk ;
+wire N_232_i ;
+wire reset_i ;
+wire [47:0] result_reg_1__NC;
+wire [33:32] result_reg_1_;
+wire [47:34] result_reg_1__ONC;
+wire OVFL_CARRYOUT ;
+wire GND ;
+wire VCC ;
+// @5:1121
+  MACC_PA \genblk1.result_reg[0]_mulonly_0[33:0]  (
+	.CDOUT(result_reg_1__NC[47:0]),
+	.OVFL_CARRYOUT(OVFL_CARRYOUT),
+	.P({result_reg_1__ONC[47:34], result_reg_1_[33:32], legup_mult_unsigned_17_17_1_0_result[31:0]}),
+	.P_BYPASS(GND),
+	.P_SRST_N(reset_i),
+	.P_EN(N_232_i),
+	.AL_N(VCC),
+	.CLK(clk),
+	.A({GND, b_read_data_a[16:0]}),
+	.A_EN(VCC),
+	.A_SRST_N(VCC),
+	.A_BYPASS(VCC),
+	.B({GND, a_read_data_a[16:0]}),
+	.B_EN(VCC),
+	.B_SRST_N(VCC),
+	.B_BYPASS(VCC),
+	.C({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.C_EN(VCC),
+	.C_SRST_N(VCC),
+	.C_BYPASS(VCC),
+	.C_ARST_N(VCC),
+	.D({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.D_EN(VCC),
+	.D_SRST_N(VCC),
+	.D_BYPASS(VCC),
+	.D_ARST_N(VCC),
+	.CDIN({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.PASUB(GND),
+	.PASUB_EN(VCC),
+	.PASUB_SL_N(VCC),
+	.PASUB_AD_N(VCC),
+	.PASUB_SD_N(GND),
+	.PASUB_BYPASS(VCC),
+	.CDIN_FDBK_SEL({GND, GND}),
+	.CDIN_FDBK_SEL_EN(VCC),
+	.CDIN_FDBK_SEL_SL_N(VCC),
+	.CDIN_FDBK_SEL_AD_N({VCC, VCC}),
+	.CDIN_FDBK_SEL_SD_N({GND, GND}),
+	.CDIN_FDBK_SEL_BYPASS(VCC),
+	.ARSHFT17(GND),
+	.ARSHFT17_EN(VCC),
+	.ARSHFT17_SL_N(VCC),
+	.ARSHFT17_AD_N(VCC),
+	.ARSHFT17_SD_N(GND),
+	.ARSHFT17_BYPASS(VCC),
+	.SUB(GND),
+	.SUB_EN(VCC),
+	.SUB_SL_N(VCC),
+	.SUB_AD_N(VCC),
+	.SUB_SD_N(VCC),
+	.SUB_BYPASS(VCC),
+	.SIMD(GND),
+	.DOTP(GND),
+	.OVFL_CARRYOUT_SEL(GND),
+	.CARRYIN(GND)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* ALU_legup_mult_pipelined_17s_17s_34s_1s_UNSIGNED_0s_1s */
+
+module ALU_legup_mult_17s_17s_34s_1s_UNSIGNED_0s (
+  legup_mult_unsigned_17_17_1_0_result,
+  b_read_data_a,
+  a_read_data_a,
+  reset_i,
+  N_232_i,
+  clk
+)
+;
+output [31:0] legup_mult_unsigned_17_17_1_0_result ;
+input [16:0] b_read_data_a ;
+input [16:0] a_read_data_a ;
+input reset_i ;
+input N_232_i ;
+input clk ;
+wire reset_i ;
+wire N_232_i ;
+wire clk ;
+wire GND ;
+wire VCC ;
+// @5:954
+  ALU_legup_mult_pipelined_17s_17s_34s_1s_UNSIGNED_0s_1s \genblk1.legup_mult_pipelined_inst  (
+	.a_read_data_a(a_read_data_a[16:0]),
+	.b_read_data_a(b_read_data_a[16:0]),
+	.legup_mult_unsigned_17_17_1_0_result(legup_mult_unsigned_17_17_1_0_result[31:0]),
+	.clk(clk),
+	.N_232_i(N_232_i),
+	.reset_i(reset_i)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* ALU_legup_mult_17s_17s_34s_1s_UNSIGNED_0s */
+
+module ALU_legup_mult_pipelined_17s_15s_32s_1s_UNSIGNED_0s_1s (
+  a_read_data_a,
+  b_read_data_a,
+  legup_mult_unsigned_17_15_1_1_result,
+  clk,
+  N_232_i,
+  reset_i
+)
+;
+input [31:17] a_read_data_a ;
+input [16:0] b_read_data_a ;
+output [14:0] legup_mult_unsigned_17_15_1_1_result ;
+input clk ;
+input N_232_i ;
+input reset_i ;
+wire clk ;
+wire N_232_i ;
+wire reset_i ;
+wire [47:0] result_reg_1__NC;
+wire [31:15] result_reg_1_;
+wire [47:32] result_reg_1__ONC;
+wire OVFL_CARRYOUT_0 ;
+wire GND ;
+wire VCC ;
+// @5:1121
+  MACC_PA \genblk1.result_reg[0]_mulonly_0[31:0]  (
+	.CDOUT(result_reg_1__NC[47:0]),
+	.OVFL_CARRYOUT(OVFL_CARRYOUT_0),
+	.P({result_reg_1__ONC[47:32], result_reg_1_[31:15], legup_mult_unsigned_17_15_1_1_result[14:0]}),
+	.P_BYPASS(GND),
+	.P_SRST_N(reset_i),
+	.P_EN(N_232_i),
+	.AL_N(VCC),
+	.CLK(clk),
+	.A({GND, b_read_data_a[16:0]}),
+	.A_EN(VCC),
+	.A_SRST_N(VCC),
+	.A_BYPASS(VCC),
+	.B({GND, GND, GND, a_read_data_a[31:17]}),
+	.B_EN(VCC),
+	.B_SRST_N(VCC),
+	.B_BYPASS(VCC),
+	.C({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.C_EN(VCC),
+	.C_SRST_N(VCC),
+	.C_BYPASS(VCC),
+	.C_ARST_N(VCC),
+	.D({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.D_EN(VCC),
+	.D_SRST_N(VCC),
+	.D_BYPASS(VCC),
+	.D_ARST_N(VCC),
+	.CDIN({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.PASUB(GND),
+	.PASUB_EN(VCC),
+	.PASUB_SL_N(VCC),
+	.PASUB_AD_N(VCC),
+	.PASUB_SD_N(GND),
+	.PASUB_BYPASS(VCC),
+	.CDIN_FDBK_SEL({GND, GND}),
+	.CDIN_FDBK_SEL_EN(VCC),
+	.CDIN_FDBK_SEL_SL_N(VCC),
+	.CDIN_FDBK_SEL_AD_N({VCC, VCC}),
+	.CDIN_FDBK_SEL_SD_N({GND, GND}),
+	.CDIN_FDBK_SEL_BYPASS(VCC),
+	.ARSHFT17(GND),
+	.ARSHFT17_EN(VCC),
+	.ARSHFT17_SL_N(VCC),
+	.ARSHFT17_AD_N(VCC),
+	.ARSHFT17_SD_N(GND),
+	.ARSHFT17_BYPASS(VCC),
+	.SUB(GND),
+	.SUB_EN(VCC),
+	.SUB_SL_N(VCC),
+	.SUB_AD_N(VCC),
+	.SUB_SD_N(VCC),
+	.SUB_BYPASS(VCC),
+	.SIMD(GND),
+	.DOTP(GND),
+	.OVFL_CARRYOUT_SEL(GND),
+	.CARRYIN(GND)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* ALU_legup_mult_pipelined_17s_15s_32s_1s_UNSIGNED_0s_1s */
+
+module ALU_legup_mult_17s_15s_32s_1s_UNSIGNED_0s (
+  legup_mult_unsigned_17_15_1_1_result,
+  b_read_data_a,
+  a_read_data_a,
+  reset_i,
+  N_232_i,
+  clk
+)
+;
+output [14:0] legup_mult_unsigned_17_15_1_1_result ;
+input [16:0] b_read_data_a ;
+input [31:17] a_read_data_a ;
+input reset_i ;
+input N_232_i ;
+input clk ;
+wire reset_i ;
+wire N_232_i ;
+wire clk ;
+wire GND ;
+wire VCC ;
+// @5:954
+  ALU_legup_mult_pipelined_17s_15s_32s_1s_UNSIGNED_0s_1s \genblk1.legup_mult_pipelined_inst  (
+	.a_read_data_a(a_read_data_a[31:17]),
+	.b_read_data_a(b_read_data_a[16:0]),
+	.legup_mult_unsigned_17_15_1_1_result(legup_mult_unsigned_17_15_1_1_result[14:0]),
+	.clk(clk),
+	.N_232_i(N_232_i),
+	.reset_i(reset_i)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* ALU_legup_mult_17s_15s_32s_1s_UNSIGNED_0s */
+
+module ALU_legup_mult_pipelined_15s_17s_32s_1s_UNSIGNED_0s_1s (
+  a_read_data_a,
+  b_read_data_a,
+  legup_mult_unsigned_15_17_1_2_result,
+  clk,
+  reset_i,
+  ALU_BB_2_add17_0_0,
+  N_232_i_1z,
+  reset,
+  a_clken
+)
+;
+input [16:0] a_read_data_a ;
+input [31:17] b_read_data_a ;
+output [14:1] legup_mult_unsigned_15_17_1_2_result ;
+input clk ;
+input reset_i ;
+output ALU_BB_2_add17_0_0 ;
+output N_232_i_1z ;
+input reset ;
+input a_clken ;
+wire clk ;
+wire reset_i ;
+wire ALU_BB_2_add17_0_0 ;
+wire N_232_i_1z ;
+wire reset ;
+wire a_clken ;
+wire [47:0] result_reg_1__NC;
+wire [31:15] result_reg_1_;
+wire [47:32] result_reg_1__ONC;
+wire OVFL_CARRYOUT_1 ;
+wire GND ;
+wire VCC ;
+// @5:1121
+  CFG2 N_232_i (
+	.A(a_clken),
+	.B(reset),
+	.Y(N_232_i_1z)
+);
+defparam N_232_i.INIT=4'hE;
+// @5:1121
+  MACC_PA \genblk1.result_reg[0]_mulonly_0[31:0]  (
+	.CDOUT(result_reg_1__NC[47:0]),
+	.OVFL_CARRYOUT(OVFL_CARRYOUT_1),
+	.P({result_reg_1__ONC[47:32], result_reg_1_[31:15], legup_mult_unsigned_15_17_1_2_result[14:1], ALU_BB_2_add17_0_0}),
+	.P_BYPASS(GND),
+	.P_SRST_N(reset_i),
+	.P_EN(N_232_i_1z),
+	.AL_N(VCC),
+	.CLK(clk),
+	.A({GND, GND, GND, b_read_data_a[31:17]}),
+	.A_EN(VCC),
+	.A_SRST_N(VCC),
+	.A_BYPASS(VCC),
+	.B({GND, a_read_data_a[16:0]}),
+	.B_EN(VCC),
+	.B_SRST_N(VCC),
+	.B_BYPASS(VCC),
+	.C({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.C_EN(VCC),
+	.C_SRST_N(VCC),
+	.C_BYPASS(VCC),
+	.C_ARST_N(VCC),
+	.D({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.D_EN(VCC),
+	.D_SRST_N(VCC),
+	.D_BYPASS(VCC),
+	.D_ARST_N(VCC),
+	.CDIN({GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND, GND}),
+	.PASUB(GND),
+	.PASUB_EN(VCC),
+	.PASUB_SL_N(VCC),
+	.PASUB_AD_N(VCC),
+	.PASUB_SD_N(GND),
+	.PASUB_BYPASS(VCC),
+	.CDIN_FDBK_SEL({GND, GND}),
+	.CDIN_FDBK_SEL_EN(VCC),
+	.CDIN_FDBK_SEL_SL_N(VCC),
+	.CDIN_FDBK_SEL_AD_N({VCC, VCC}),
+	.CDIN_FDBK_SEL_SD_N({GND, GND}),
+	.CDIN_FDBK_SEL_BYPASS(VCC),
+	.ARSHFT17(GND),
+	.ARSHFT17_EN(VCC),
+	.ARSHFT17_SL_N(VCC),
+	.ARSHFT17_AD_N(VCC),
+	.ARSHFT17_SD_N(GND),
+	.ARSHFT17_BYPASS(VCC),
+	.SUB(GND),
+	.SUB_EN(VCC),
+	.SUB_SL_N(VCC),
+	.SUB_AD_N(VCC),
+	.SUB_SD_N(VCC),
+	.SUB_BYPASS(VCC),
+	.SIMD(GND),
+	.DOTP(GND),
+	.OVFL_CARRYOUT_SEL(GND),
+	.CARRYIN(GND)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* ALU_legup_mult_pipelined_15s_17s_32s_1s_UNSIGNED_0s_1s */
+
+module ALU_legup_mult_15s_17s_32s_1s_UNSIGNED_0s (
+  legup_mult_unsigned_15_17_1_2_result,
+  b_read_data_a,
+  a_read_data_a,
+  a_clken,
+  reset,
+  N_232_i,
+  ALU_BB_2_add17_0_0,
+  reset_i,
+  clk
+)
+;
+output [14:1] legup_mult_unsigned_15_17_1_2_result ;
+input [31:17] b_read_data_a ;
+input [16:0] a_read_data_a ;
+input a_clken ;
+input reset ;
+output N_232_i ;
+output ALU_BB_2_add17_0_0 ;
+input reset_i ;
+input clk ;
+wire a_clken ;
+wire reset ;
+wire N_232_i ;
+wire ALU_BB_2_add17_0_0 ;
+wire reset_i ;
+wire clk ;
+wire GND ;
+wire VCC ;
+// @5:954
+  ALU_legup_mult_pipelined_15s_17s_32s_1s_UNSIGNED_0s_1s \genblk1.legup_mult_pipelined_inst  (
+	.a_read_data_a(a_read_data_a[16:0]),
+	.b_read_data_a(b_read_data_a[31:17]),
+	.legup_mult_unsigned_15_17_1_2_result(legup_mult_unsigned_15_17_1_2_result[14:1]),
+	.clk(clk),
+	.reset_i(reset_i),
+	.ALU_BB_2_add17_0_0(ALU_BB_2_add17_0_0),
+	.N_232_i_1z(N_232_i),
+	.reset(reset),
+	.a_clken(a_clken)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* ALU_legup_mult_15s_17s_32s_1s_UNSIGNED_0s */
+
+module ALU_ALU (
+  result_write_data_a,
+  result_address_a,
+  a_address_a,
+  a_read_data_a,
+  b_read_data_a,
+  cur_state_i_i_0,
+  start,
+  finish_1z,
+  a_clken,
+  result_write_en_a,
+  a_read_en_a,
+  clk,
+  reset
+)
+;
+output [63:0] result_write_data_a ;
+output [6:0] result_address_a ;
+output [6:0] a_address_a ;
+input [31:0] a_read_data_a ;
+input [31:0] b_read_data_a ;
+output cur_state_i_i_0 ;
+input start ;
+output finish_1z ;
+output a_clken ;
+output result_write_en_a ;
+output a_read_en_a ;
+input clk ;
+input reset ;
+wire cur_state_i_i_0 ;
+wire start ;
+wire finish_1z ;
+wire a_clken ;
+wire result_write_en_a ;
+wire a_read_en_a ;
+wire clk ;
+wire reset ;
+wire [0:0] cur_state_i_Z;
+wire [2:0] for_loop_alu_cpp_24_5_num_active_iterations_Z;
+wire [2:0] SUM;
+wire [6:0] for_loop_alu_cpp_24_5_inductionVar_stage0_Z;
+wire [5:0] for_loop_alu_cpp_24_5_inductionVar_stage0_s;
+wire [6:6] for_loop_alu_cpp_24_5_inductionVar_stage0_s_Z;
+wire [2:2] cur_state_srsts_i_1;
+wire [1:1] cur_state_Z;
+wire [9:3] ALU_BB_2_addr18_reg_stage1_Z;
+wire [31:0] ALU_BB_2_add_reg_stage2_Z;
+wire [31:1] ALU_BB_2_add;
+wire [9:3] ALU_BB_2_addr18_reg_stage2_Z;
+wire [31:17] ALU_BB_2_add17;
+wire [31:0] legup_mult_unsigned_17_17_1_0_result;
+wire [14:1] ALU_BB_2_add17_0_0_Z;
+wire [14:0] legup_mult_unsigned_17_15_1_1_result;
+wire [14:1] legup_mult_unsigned_15_17_1_2_result;
+wire [5:0] for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z;
+wire [5:0] for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Y;
+wire [6:6] for_loop_alu_cpp_24_5_inductionVar_stage0_s_FCO;
+wire [6:6] for_loop_alu_cpp_24_5_inductionVar_stage0_s_Y;
+wire [0:0] un1_for_loop_alu_cpp_24_5_num_active_iterations6_Z;
+wire reset_i ;
+wire VCC ;
+wire GND ;
+wire for_loop_alu_cpp_24_5_pipeline_finish_reg_Z ;
+wire for_loop_alu_cpp_24_5_pipeline_finish_reg_3_Z ;
+wire for_loop_alu_cpp_24_5_start_Z ;
+wire for_loop_alu_cpp_24_5_valid_bit_3_Z ;
+wire for_loop_alu_cpp_24_5_valid_bit_1_Z ;
+wire for_loop_alu_cpp_24_5_epilogue_Z ;
+wire for_loop_alu_cpp_24_5_epilogue_0_sqmuxa_Z ;
+wire un1_for_loop_alu_cpp_24_5_epilogue_1_sqmuxa_or ;
+wire for_loop_alu_cpp_24_5_active_Z ;
+wire for_loop_alu_cpp_24_5_pipeline_finishing_Z ;
+wire un1_for_loop_alu_cpp_24_5_active_1_sqmuxa_or ;
+wire un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI97BRC_Z ;
+wire for_loop_alu_cpp_24_5_inductionVar_stage0e ;
+wire N_235 ;
+wire for_loop_alu_cpp_24_5_inductionVar_stage0_0_sqmuxa_Z ;
+wire N_226_i ;
+wire finishce_Z ;
+wire ALU_BB_2_add_0_cry_0_Y ;
+wire ALU_BB_2_add_0_cry_0_Z ;
+wire ALU_BB_2_add_0_cry_0_S ;
+wire ALU_BB_2_add_0_cry_1_Z ;
+wire ALU_BB_2_add_0_cry_1_Y ;
+wire ALU_BB_2_add_0_cry_2_Z ;
+wire ALU_BB_2_add_0_cry_2_Y ;
+wire ALU_BB_2_add_0_cry_3_Z ;
+wire ALU_BB_2_add_0_cry_3_Y ;
+wire ALU_BB_2_add_0_cry_4_Z ;
+wire ALU_BB_2_add_0_cry_4_Y ;
+wire ALU_BB_2_add_0_cry_5_Z ;
+wire ALU_BB_2_add_0_cry_5_Y ;
+wire ALU_BB_2_add_0_cry_6_Z ;
+wire ALU_BB_2_add_0_cry_6_Y ;
+wire ALU_BB_2_add_0_cry_7_Z ;
+wire ALU_BB_2_add_0_cry_7_Y ;
+wire ALU_BB_2_add_0_cry_8_Z ;
+wire ALU_BB_2_add_0_cry_8_Y ;
+wire ALU_BB_2_add_0_cry_9_Z ;
+wire ALU_BB_2_add_0_cry_9_Y ;
+wire ALU_BB_2_add_0_cry_10_Z ;
+wire ALU_BB_2_add_0_cry_10_Y ;
+wire ALU_BB_2_add_0_cry_11_Z ;
+wire ALU_BB_2_add_0_cry_11_Y ;
+wire ALU_BB_2_add_0_cry_12_Z ;
+wire ALU_BB_2_add_0_cry_12_Y ;
+wire ALU_BB_2_add_0_cry_13_Z ;
+wire ALU_BB_2_add_0_cry_13_Y ;
+wire ALU_BB_2_add_0_cry_14_Z ;
+wire ALU_BB_2_add_0_cry_14_Y ;
+wire ALU_BB_2_add_0_cry_15_Z ;
+wire ALU_BB_2_add_0_cry_15_Y ;
+wire ALU_BB_2_add_0_cry_16_Z ;
+wire ALU_BB_2_add_0_cry_16_Y ;
+wire ALU_BB_2_add_0_cry_17_Z ;
+wire ALU_BB_2_add_0_cry_17_Y ;
+wire ALU_BB_2_add_0_cry_18_Z ;
+wire ALU_BB_2_add_0_cry_18_Y ;
+wire ALU_BB_2_add_0_cry_19_Z ;
+wire ALU_BB_2_add_0_cry_19_Y ;
+wire ALU_BB_2_add_0_cry_20_Z ;
+wire ALU_BB_2_add_0_cry_20_Y ;
+wire ALU_BB_2_add_0_cry_21_Z ;
+wire ALU_BB_2_add_0_cry_21_Y ;
+wire ALU_BB_2_add_0_cry_22_Z ;
+wire ALU_BB_2_add_0_cry_22_Y ;
+wire ALU_BB_2_add_0_cry_23_Z ;
+wire ALU_BB_2_add_0_cry_23_Y ;
+wire ALU_BB_2_add_0_cry_24_Z ;
+wire ALU_BB_2_add_0_cry_24_Y ;
+wire ALU_BB_2_add_0_cry_25_Z ;
+wire ALU_BB_2_add_0_cry_25_Y ;
+wire ALU_BB_2_add_0_cry_26_Z ;
+wire ALU_BB_2_add_0_cry_26_Y ;
+wire ALU_BB_2_add_0_cry_27_Z ;
+wire ALU_BB_2_add_0_cry_27_Y ;
+wire ALU_BB_2_add_0_cry_28_Z ;
+wire ALU_BB_2_add_0_cry_28_Y ;
+wire ALU_BB_2_add_0_cry_29_Z ;
+wire ALU_BB_2_add_0_cry_29_Y ;
+wire ALU_BB_2_add_0_s_31_FCO ;
+wire ALU_BB_2_add_0_s_31_Y ;
+wire ALU_BB_2_add_0_cry_30_Z ;
+wire ALU_BB_2_add_0_cry_30_Y ;
+wire ALU_BB_2_add17_0_cry_0_Z ;
+wire ALU_BB_2_add17_0_cry_0_S ;
+wire ALU_BB_2_add17_0_cry_0_Y ;
+wire ALU_BB_2_add17_0_0_cry_0_Y ;
+wire ALU_BB_2_add17_0_cry_1_Z ;
+wire ALU_BB_2_add17_0_cry_1_Y ;
+wire ALU_BB_2_add17_0_cry_2_Z ;
+wire ALU_BB_2_add17_0_cry_2_Y ;
+wire ALU_BB_2_add17_0_cry_3_Z ;
+wire ALU_BB_2_add17_0_cry_3_Y ;
+wire ALU_BB_2_add17_0_cry_4_Z ;
+wire ALU_BB_2_add17_0_cry_4_Y ;
+wire ALU_BB_2_add17_0_cry_5_Z ;
+wire ALU_BB_2_add17_0_cry_5_Y ;
+wire ALU_BB_2_add17_0_cry_6_Z ;
+wire ALU_BB_2_add17_0_cry_6_Y ;
+wire ALU_BB_2_add17_0_cry_7_Z ;
+wire ALU_BB_2_add17_0_cry_7_Y ;
+wire ALU_BB_2_add17_0_cry_8_Z ;
+wire ALU_BB_2_add17_0_cry_8_Y ;
+wire ALU_BB_2_add17_0_cry_9_Z ;
+wire ALU_BB_2_add17_0_cry_9_Y ;
+wire ALU_BB_2_add17_0_cry_10_Z ;
+wire ALU_BB_2_add17_0_cry_10_Y ;
+wire ALU_BB_2_add17_0_cry_11_Z ;
+wire ALU_BB_2_add17_0_cry_11_Y ;
+wire ALU_BB_2_add17_0_cry_12_Z ;
+wire ALU_BB_2_add17_0_cry_12_Y ;
+wire ALU_BB_2_add17_0_s_14_FCO ;
+wire ALU_BB_2_add17_0_s_14_Y ;
+wire ALU_BB_2_add17_0_cry_13_Z ;
+wire ALU_BB_2_add17_0_cry_13_Y ;
+wire ALU_BB_2_add17_0_0_cry_0_Z ;
+wire ALU_BB_2_add17_0_0_cry_0_S ;
+wire ALU_BB_2_add17_0_0 ;
+wire ALU_BB_2_add17_0_0_cry_1_Z ;
+wire ALU_BB_2_add17_0_0_cry_1_Y ;
+wire ALU_BB_2_add17_0_0_cry_2_Z ;
+wire ALU_BB_2_add17_0_0_cry_2_Y ;
+wire ALU_BB_2_add17_0_0_cry_3_Z ;
+wire ALU_BB_2_add17_0_0_cry_3_Y ;
+wire ALU_BB_2_add17_0_0_cry_4_Z ;
+wire ALU_BB_2_add17_0_0_cry_4_Y ;
+wire ALU_BB_2_add17_0_0_cry_5_Z ;
+wire ALU_BB_2_add17_0_0_cry_5_Y ;
+wire ALU_BB_2_add17_0_0_cry_6_Z ;
+wire ALU_BB_2_add17_0_0_cry_6_Y ;
+wire ALU_BB_2_add17_0_0_cry_7_Z ;
+wire ALU_BB_2_add17_0_0_cry_7_Y ;
+wire ALU_BB_2_add17_0_0_cry_8_Z ;
+wire ALU_BB_2_add17_0_0_cry_8_Y ;
+wire ALU_BB_2_add17_0_0_cry_9_Z ;
+wire ALU_BB_2_add17_0_0_cry_9_Y ;
+wire ALU_BB_2_add17_0_0_cry_10_Z ;
+wire ALU_BB_2_add17_0_0_cry_10_Y ;
+wire ALU_BB_2_add17_0_0_cry_11_Z ;
+wire ALU_BB_2_add17_0_0_cry_11_Y ;
+wire ALU_BB_2_add17_0_0_cry_12_Z ;
+wire ALU_BB_2_add17_0_0_cry_12_Y ;
+wire ALU_BB_2_add17_0_0_s_14_FCO ;
+wire ALU_BB_2_add17_0_0_s_14_Y ;
+wire ALU_BB_2_add17_0_0_cry_13_Z ;
+wire ALU_BB_2_add17_0_0_cry_13_Y ;
+wire for_loop_alu_cpp_24_5_inductionVar_stage0_s_24_FCO ;
+wire for_loop_alu_cpp_24_5_inductionVar_stage0_s_24_S ;
+wire for_loop_alu_cpp_24_5_inductionVar_stage0_s_24_Y ;
+wire for_loop_alu_cpp_24_5_start_2_Z ;
+wire for_loop_alu_cpp_24_5_pipeline_finishing_2_Z ;
+wire for_loop_alu_cpp_24_5_pipeline_exit_cond_3_Z ;
+wire un1_for_loop_alu_cpp_24_5_activate_pipeline_Z ;
+wire for_loop_alu_cpp_24_5_pipeline_exit_cond_Z ;
+wire for_loop_alu_cpp_24_5_num_active_iterations_0_sqmuxa_Z ;
+wire CO1 ;
+wire N_205 ;
+wire N_204 ;
+wire N_203 ;
+wire N_232_i ;
+  CFG1 \cur_state_i_RNI7NAS[0]  (
+	.A(cur_state_i_Z[0]),
+	.Y(cur_state_i_i_0)
+);
+defparam \cur_state_i_RNI7NAS[0] .INIT=2'h1;
+  CFG1 reset_i_0 (
+	.A(reset),
+	.Y(reset_i)
+);
+defparam reset_i_0.INIT=2'h1;
+// @5:697
+  SLE \for_loop_alu_cpp_24_5_num_active_iterations[0]  (
+	.Q(for_loop_alu_cpp_24_5_num_active_iterations_Z[0]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(SUM[0]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:697
+  SLE \for_loop_alu_cpp_24_5_num_active_iterations[1]  (
+	.Q(for_loop_alu_cpp_24_5_num_active_iterations_Z[1]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(SUM[1]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:697
+  SLE \for_loop_alu_cpp_24_5_num_active_iterations[2]  (
+	.Q(for_loop_alu_cpp_24_5_num_active_iterations_Z[2]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(SUM[2]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:712
+  SLE for_loop_alu_cpp_24_5_pipeline_finish_reg (
+	.Q(for_loop_alu_cpp_24_5_pipeline_finish_reg_Z),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_pipeline_finish_reg_3_Z),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:569
+  SLE for_loop_alu_cpp_24_5_valid_bit_0 (
+	.Q(a_read_en_a),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_start_Z),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:602
+  SLE for_loop_alu_cpp_24_5_valid_bit_3 (
+	.Q(for_loop_alu_cpp_24_5_valid_bit_3_Z),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(result_write_en_a),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:591
+  SLE for_loop_alu_cpp_24_5_valid_bit_2 (
+	.Q(result_write_en_a),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:676
+  SLE for_loop_alu_cpp_24_5_epilogue (
+	.Q(for_loop_alu_cpp_24_5_epilogue_Z),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_epilogue_0_sqmuxa_Z),
+	.EN(un1_for_loop_alu_cpp_24_5_epilogue_1_sqmuxa_or),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:655
+  SLE for_loop_alu_cpp_24_5_active (
+	.Q(for_loop_alu_cpp_24_5_active_Z),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_pipeline_finishing_Z),
+	.EN(un1_for_loop_alu_cpp_24_5_active_1_sqmuxa_or),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:640
+  SLE \for_loop_alu_cpp_24_5_inductionVar_stage0[0]  (
+	.Q(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[0]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_s[0]),
+	.EN(un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI97BRC_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:640
+  SLE \for_loop_alu_cpp_24_5_inductionVar_stage0[1]  (
+	.Q(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[1]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_s[1]),
+	.EN(un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI97BRC_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:640
+  SLE \for_loop_alu_cpp_24_5_inductionVar_stage0[2]  (
+	.Q(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[2]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_s[2]),
+	.EN(un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI97BRC_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:640
+  SLE \for_loop_alu_cpp_24_5_inductionVar_stage0[3]  (
+	.Q(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[3]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_s[3]),
+	.EN(un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI97BRC_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:640
+  SLE \for_loop_alu_cpp_24_5_inductionVar_stage0[4]  (
+	.Q(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[4]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_s[4]),
+	.EN(un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI97BRC_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:640
+  SLE \for_loop_alu_cpp_24_5_inductionVar_stage0[5]  (
+	.Q(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[5]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_s[5]),
+	.EN(un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI97BRC_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:640
+  SLE \for_loop_alu_cpp_24_5_inductionVar_stage0[6]  (
+	.Q(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[6]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_s_Z[6]),
+	.EN(un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI97BRC_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+  CFG2 un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI97BRC (
+	.A(for_loop_alu_cpp_24_5_inductionVar_stage0e),
+	.B(reset),
+	.Y(un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI97BRC_Z)
+);
+defparam un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI97BRC.INIT=4'hE;
+  SLE \cur_state_i[0]  (
+	.Q(cur_state_i_Z[0]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(cur_state_srsts_i_1[2]),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:472
+  SLE \cur_state[1]  (
+	.Q(cur_state_Z[1]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(N_235),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(reset_i)
+);
+// @5:580
+  SLE for_loop_alu_cpp_24_5_valid_bit_1 (
+	.Q(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_0_sqmuxa_Z),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:472
+  SLE \cur_state[2]  (
+	.Q(a_clken),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(N_226_i),
+	.EN(VCC),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:825
+  SLE finish (
+	.Q(finish_1z),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(cur_state_Z[1]),
+	.EN(finishce_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:630
+  SLE \ALU_BB_2_addr18_reg_stage1[4]  (
+	.Q(ALU_BB_2_addr18_reg_stage1_Z[4]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[1]),
+	.EN(a_read_en_a),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:630
+  SLE \ALU_BB_2_addr18_reg_stage1[3]  (
+	.Q(ALU_BB_2_addr18_reg_stage1_Z[3]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[0]),
+	.EN(a_read_en_a),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[9]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[9]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[9]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[8]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[8]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[8]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[7]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[7]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[7]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[6]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[6]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[6]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[5]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[5]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[5]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[4]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[4]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[4]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[3]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[3]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[3]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[2]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[2]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[2]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[1]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[1]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[1]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[0]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[0]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add_0_cry_0_Y),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:630
+  SLE \ALU_BB_2_addr18_reg_stage1[9]  (
+	.Q(ALU_BB_2_addr18_reg_stage1_Z[9]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[6]),
+	.EN(a_read_en_a),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:630
+  SLE \ALU_BB_2_addr18_reg_stage1[8]  (
+	.Q(ALU_BB_2_addr18_reg_stage1_Z[8]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[5]),
+	.EN(a_read_en_a),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:630
+  SLE \ALU_BB_2_addr18_reg_stage1[7]  (
+	.Q(ALU_BB_2_addr18_reg_stage1_Z[7]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[4]),
+	.EN(a_read_en_a),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:630
+  SLE \ALU_BB_2_addr18_reg_stage1[6]  (
+	.Q(ALU_BB_2_addr18_reg_stage1_Z[6]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[3]),
+	.EN(a_read_en_a),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:630
+  SLE \ALU_BB_2_addr18_reg_stage1[5]  (
+	.Q(ALU_BB_2_addr18_reg_stage1_Z[5]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[2]),
+	.EN(a_read_en_a),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[24]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[24]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[24]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[23]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[23]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[23]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[22]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[22]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[22]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[21]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[21]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[21]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[20]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[20]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[20]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[19]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[19]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[19]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[18]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[18]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[18]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[17]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[17]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[17]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[16]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[16]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[16]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[15]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[15]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[15]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[14]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[14]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[14]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[13]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[13]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[13]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[12]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[12]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[12]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[11]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[11]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[11]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[10]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[10]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[10]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:635
+  SLE \ALU_BB_2_addr18_reg_stage2[9]  (
+	.Q(ALU_BB_2_addr18_reg_stage2_Z[9]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_addr18_reg_stage1_Z[9]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:635
+  SLE \ALU_BB_2_addr18_reg_stage2[8]  (
+	.Q(ALU_BB_2_addr18_reg_stage2_Z[8]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_addr18_reg_stage1_Z[8]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:635
+  SLE \ALU_BB_2_addr18_reg_stage2[7]  (
+	.Q(ALU_BB_2_addr18_reg_stage2_Z[7]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_addr18_reg_stage1_Z[7]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:635
+  SLE \ALU_BB_2_addr18_reg_stage2[6]  (
+	.Q(ALU_BB_2_addr18_reg_stage2_Z[6]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_addr18_reg_stage1_Z[6]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:635
+  SLE \ALU_BB_2_addr18_reg_stage2[5]  (
+	.Q(ALU_BB_2_addr18_reg_stage2_Z[5]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_addr18_reg_stage1_Z[5]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:635
+  SLE \ALU_BB_2_addr18_reg_stage2[4]  (
+	.Q(ALU_BB_2_addr18_reg_stage2_Z[4]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_addr18_reg_stage1_Z[4]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:635
+  SLE \ALU_BB_2_addr18_reg_stage2[3]  (
+	.Q(ALU_BB_2_addr18_reg_stage2_Z[3]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_addr18_reg_stage1_Z[3]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[31]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[31]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[31]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[30]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[30]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[30]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[29]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[29]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[29]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[28]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[28]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[28]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[27]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[27]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[27]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[26]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[26]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[26]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:625
+  SLE \ALU_BB_2_add_reg_stage2[25]  (
+	.Q(ALU_BB_2_add_reg_stage2_Z[25]),
+	.ADn(VCC),
+	.ALn(VCC),
+	.CLK(clk),
+	.D(ALU_BB_2_add[25]),
+	.EN(for_loop_alu_cpp_24_5_valid_bit_1_Z),
+	.LAT(GND),
+	.SD(GND),
+	.SLn(VCC)
+);
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_0 (
+	.FCO(ALU_BB_2_add_0_cry_0_Z),
+	.S(ALU_BB_2_add_0_cry_0_S),
+	.Y(ALU_BB_2_add_0_cry_0_Y),
+	.B(b_read_data_a[0]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[0]),
+	.FCI(GND)
+);
+defparam ALU_BB_2_add_0_cry_0.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_1 (
+	.FCO(ALU_BB_2_add_0_cry_1_Z),
+	.S(ALU_BB_2_add[1]),
+	.Y(ALU_BB_2_add_0_cry_1_Y),
+	.B(b_read_data_a[1]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[1]),
+	.FCI(ALU_BB_2_add_0_cry_0_Z)
+);
+defparam ALU_BB_2_add_0_cry_1.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_2 (
+	.FCO(ALU_BB_2_add_0_cry_2_Z),
+	.S(ALU_BB_2_add[2]),
+	.Y(ALU_BB_2_add_0_cry_2_Y),
+	.B(b_read_data_a[2]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[2]),
+	.FCI(ALU_BB_2_add_0_cry_1_Z)
+);
+defparam ALU_BB_2_add_0_cry_2.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_3 (
+	.FCO(ALU_BB_2_add_0_cry_3_Z),
+	.S(ALU_BB_2_add[3]),
+	.Y(ALU_BB_2_add_0_cry_3_Y),
+	.B(b_read_data_a[3]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[3]),
+	.FCI(ALU_BB_2_add_0_cry_2_Z)
+);
+defparam ALU_BB_2_add_0_cry_3.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_4 (
+	.FCO(ALU_BB_2_add_0_cry_4_Z),
+	.S(ALU_BB_2_add[4]),
+	.Y(ALU_BB_2_add_0_cry_4_Y),
+	.B(b_read_data_a[4]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[4]),
+	.FCI(ALU_BB_2_add_0_cry_3_Z)
+);
+defparam ALU_BB_2_add_0_cry_4.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_5 (
+	.FCO(ALU_BB_2_add_0_cry_5_Z),
+	.S(ALU_BB_2_add[5]),
+	.Y(ALU_BB_2_add_0_cry_5_Y),
+	.B(b_read_data_a[5]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[5]),
+	.FCI(ALU_BB_2_add_0_cry_4_Z)
+);
+defparam ALU_BB_2_add_0_cry_5.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_6 (
+	.FCO(ALU_BB_2_add_0_cry_6_Z),
+	.S(ALU_BB_2_add[6]),
+	.Y(ALU_BB_2_add_0_cry_6_Y),
+	.B(b_read_data_a[6]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[6]),
+	.FCI(ALU_BB_2_add_0_cry_5_Z)
+);
+defparam ALU_BB_2_add_0_cry_6.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_7 (
+	.FCO(ALU_BB_2_add_0_cry_7_Z),
+	.S(ALU_BB_2_add[7]),
+	.Y(ALU_BB_2_add_0_cry_7_Y),
+	.B(b_read_data_a[7]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[7]),
+	.FCI(ALU_BB_2_add_0_cry_6_Z)
+);
+defparam ALU_BB_2_add_0_cry_7.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_8 (
+	.FCO(ALU_BB_2_add_0_cry_8_Z),
+	.S(ALU_BB_2_add[8]),
+	.Y(ALU_BB_2_add_0_cry_8_Y),
+	.B(b_read_data_a[8]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[8]),
+	.FCI(ALU_BB_2_add_0_cry_7_Z)
+);
+defparam ALU_BB_2_add_0_cry_8.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_9 (
+	.FCO(ALU_BB_2_add_0_cry_9_Z),
+	.S(ALU_BB_2_add[9]),
+	.Y(ALU_BB_2_add_0_cry_9_Y),
+	.B(b_read_data_a[9]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[9]),
+	.FCI(ALU_BB_2_add_0_cry_8_Z)
+);
+defparam ALU_BB_2_add_0_cry_9.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_10 (
+	.FCO(ALU_BB_2_add_0_cry_10_Z),
+	.S(ALU_BB_2_add[10]),
+	.Y(ALU_BB_2_add_0_cry_10_Y),
+	.B(b_read_data_a[10]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[10]),
+	.FCI(ALU_BB_2_add_0_cry_9_Z)
+);
+defparam ALU_BB_2_add_0_cry_10.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_11 (
+	.FCO(ALU_BB_2_add_0_cry_11_Z),
+	.S(ALU_BB_2_add[11]),
+	.Y(ALU_BB_2_add_0_cry_11_Y),
+	.B(b_read_data_a[11]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[11]),
+	.FCI(ALU_BB_2_add_0_cry_10_Z)
+);
+defparam ALU_BB_2_add_0_cry_11.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_12 (
+	.FCO(ALU_BB_2_add_0_cry_12_Z),
+	.S(ALU_BB_2_add[12]),
+	.Y(ALU_BB_2_add_0_cry_12_Y),
+	.B(b_read_data_a[12]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[12]),
+	.FCI(ALU_BB_2_add_0_cry_11_Z)
+);
+defparam ALU_BB_2_add_0_cry_12.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_13 (
+	.FCO(ALU_BB_2_add_0_cry_13_Z),
+	.S(ALU_BB_2_add[13]),
+	.Y(ALU_BB_2_add_0_cry_13_Y),
+	.B(b_read_data_a[13]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[13]),
+	.FCI(ALU_BB_2_add_0_cry_12_Z)
+);
+defparam ALU_BB_2_add_0_cry_13.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_14 (
+	.FCO(ALU_BB_2_add_0_cry_14_Z),
+	.S(ALU_BB_2_add[14]),
+	.Y(ALU_BB_2_add_0_cry_14_Y),
+	.B(b_read_data_a[14]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[14]),
+	.FCI(ALU_BB_2_add_0_cry_13_Z)
+);
+defparam ALU_BB_2_add_0_cry_14.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_15 (
+	.FCO(ALU_BB_2_add_0_cry_15_Z),
+	.S(ALU_BB_2_add[15]),
+	.Y(ALU_BB_2_add_0_cry_15_Y),
+	.B(b_read_data_a[15]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[15]),
+	.FCI(ALU_BB_2_add_0_cry_14_Z)
+);
+defparam ALU_BB_2_add_0_cry_15.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_16 (
+	.FCO(ALU_BB_2_add_0_cry_16_Z),
+	.S(ALU_BB_2_add[16]),
+	.Y(ALU_BB_2_add_0_cry_16_Y),
+	.B(b_read_data_a[16]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[16]),
+	.FCI(ALU_BB_2_add_0_cry_15_Z)
+);
+defparam ALU_BB_2_add_0_cry_16.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_17 (
+	.FCO(ALU_BB_2_add_0_cry_17_Z),
+	.S(ALU_BB_2_add[17]),
+	.Y(ALU_BB_2_add_0_cry_17_Y),
+	.B(b_read_data_a[17]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[17]),
+	.FCI(ALU_BB_2_add_0_cry_16_Z)
+);
+defparam ALU_BB_2_add_0_cry_17.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_18 (
+	.FCO(ALU_BB_2_add_0_cry_18_Z),
+	.S(ALU_BB_2_add[18]),
+	.Y(ALU_BB_2_add_0_cry_18_Y),
+	.B(b_read_data_a[18]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[18]),
+	.FCI(ALU_BB_2_add_0_cry_17_Z)
+);
+defparam ALU_BB_2_add_0_cry_18.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_19 (
+	.FCO(ALU_BB_2_add_0_cry_19_Z),
+	.S(ALU_BB_2_add[19]),
+	.Y(ALU_BB_2_add_0_cry_19_Y),
+	.B(b_read_data_a[19]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[19]),
+	.FCI(ALU_BB_2_add_0_cry_18_Z)
+);
+defparam ALU_BB_2_add_0_cry_19.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_20 (
+	.FCO(ALU_BB_2_add_0_cry_20_Z),
+	.S(ALU_BB_2_add[20]),
+	.Y(ALU_BB_2_add_0_cry_20_Y),
+	.B(b_read_data_a[20]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[20]),
+	.FCI(ALU_BB_2_add_0_cry_19_Z)
+);
+defparam ALU_BB_2_add_0_cry_20.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_21 (
+	.FCO(ALU_BB_2_add_0_cry_21_Z),
+	.S(ALU_BB_2_add[21]),
+	.Y(ALU_BB_2_add_0_cry_21_Y),
+	.B(b_read_data_a[21]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[21]),
+	.FCI(ALU_BB_2_add_0_cry_20_Z)
+);
+defparam ALU_BB_2_add_0_cry_21.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_22 (
+	.FCO(ALU_BB_2_add_0_cry_22_Z),
+	.S(ALU_BB_2_add[22]),
+	.Y(ALU_BB_2_add_0_cry_22_Y),
+	.B(b_read_data_a[22]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[22]),
+	.FCI(ALU_BB_2_add_0_cry_21_Z)
+);
+defparam ALU_BB_2_add_0_cry_22.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_23 (
+	.FCO(ALU_BB_2_add_0_cry_23_Z),
+	.S(ALU_BB_2_add[23]),
+	.Y(ALU_BB_2_add_0_cry_23_Y),
+	.B(b_read_data_a[23]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[23]),
+	.FCI(ALU_BB_2_add_0_cry_22_Z)
+);
+defparam ALU_BB_2_add_0_cry_23.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_24 (
+	.FCO(ALU_BB_2_add_0_cry_24_Z),
+	.S(ALU_BB_2_add[24]),
+	.Y(ALU_BB_2_add_0_cry_24_Y),
+	.B(b_read_data_a[24]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[24]),
+	.FCI(ALU_BB_2_add_0_cry_23_Z)
+);
+defparam ALU_BB_2_add_0_cry_24.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_25 (
+	.FCO(ALU_BB_2_add_0_cry_25_Z),
+	.S(ALU_BB_2_add[25]),
+	.Y(ALU_BB_2_add_0_cry_25_Y),
+	.B(b_read_data_a[25]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[25]),
+	.FCI(ALU_BB_2_add_0_cry_24_Z)
+);
+defparam ALU_BB_2_add_0_cry_25.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_26 (
+	.FCO(ALU_BB_2_add_0_cry_26_Z),
+	.S(ALU_BB_2_add[26]),
+	.Y(ALU_BB_2_add_0_cry_26_Y),
+	.B(b_read_data_a[26]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[26]),
+	.FCI(ALU_BB_2_add_0_cry_25_Z)
+);
+defparam ALU_BB_2_add_0_cry_26.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_27 (
+	.FCO(ALU_BB_2_add_0_cry_27_Z),
+	.S(ALU_BB_2_add[27]),
+	.Y(ALU_BB_2_add_0_cry_27_Y),
+	.B(b_read_data_a[27]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[27]),
+	.FCI(ALU_BB_2_add_0_cry_26_Z)
+);
+defparam ALU_BB_2_add_0_cry_27.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_28 (
+	.FCO(ALU_BB_2_add_0_cry_28_Z),
+	.S(ALU_BB_2_add[28]),
+	.Y(ALU_BB_2_add_0_cry_28_Y),
+	.B(b_read_data_a[28]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[28]),
+	.FCI(ALU_BB_2_add_0_cry_27_Z)
+);
+defparam ALU_BB_2_add_0_cry_28.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_29 (
+	.FCO(ALU_BB_2_add_0_cry_29_Z),
+	.S(ALU_BB_2_add[29]),
+	.Y(ALU_BB_2_add_0_cry_29_Y),
+	.B(b_read_data_a[29]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[29]),
+	.FCI(ALU_BB_2_add_0_cry_28_Z)
+);
+defparam ALU_BB_2_add_0_cry_29.INIT=20'h555AA;
+// @5:522
+  ARI1 ALU_BB_2_add_0_s_31 (
+	.FCO(ALU_BB_2_add_0_s_31_FCO),
+	.S(ALU_BB_2_add[31]),
+	.Y(ALU_BB_2_add_0_s_31_Y),
+	.B(a_read_data_a[31]),
+	.C(b_read_data_a[31]),
+	.D(GND),
+	.A(VCC),
+	.FCI(ALU_BB_2_add_0_cry_30_Z)
+);
+defparam ALU_BB_2_add_0_s_31.INIT=20'h46600;
+// @5:522
+  ARI1 ALU_BB_2_add_0_cry_30 (
+	.FCO(ALU_BB_2_add_0_cry_30_Z),
+	.S(ALU_BB_2_add[30]),
+	.Y(ALU_BB_2_add_0_cry_30_Y),
+	.B(b_read_data_a[30]),
+	.C(GND),
+	.D(GND),
+	.A(a_read_data_a[30]),
+	.FCI(ALU_BB_2_add_0_cry_29_Z)
+);
+defparam ALU_BB_2_add_0_cry_30.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_0 (
+	.FCO(ALU_BB_2_add17_0_cry_0_Z),
+	.S(ALU_BB_2_add17_0_cry_0_S),
+	.Y(ALU_BB_2_add17_0_cry_0_Y),
+	.B(ALU_BB_2_add17_0_0_cry_0_Y),
+	.C(ALU_BB_2_add17[17]),
+	.D(GND),
+	.A(VCC),
+	.FCI(GND)
+);
+defparam ALU_BB_2_add17_0_cry_0.INIT=20'h5CCAA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_1 (
+	.FCO(ALU_BB_2_add17_0_cry_1_Z),
+	.S(ALU_BB_2_add17[18]),
+	.Y(ALU_BB_2_add17_0_cry_1_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[18]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[1]),
+	.FCI(ALU_BB_2_add17_0_cry_0_Z)
+);
+defparam ALU_BB_2_add17_0_cry_1.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_2 (
+	.FCO(ALU_BB_2_add17_0_cry_2_Z),
+	.S(ALU_BB_2_add17[19]),
+	.Y(ALU_BB_2_add17_0_cry_2_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[19]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[2]),
+	.FCI(ALU_BB_2_add17_0_cry_1_Z)
+);
+defparam ALU_BB_2_add17_0_cry_2.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_3 (
+	.FCO(ALU_BB_2_add17_0_cry_3_Z),
+	.S(ALU_BB_2_add17[20]),
+	.Y(ALU_BB_2_add17_0_cry_3_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[20]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[3]),
+	.FCI(ALU_BB_2_add17_0_cry_2_Z)
+);
+defparam ALU_BB_2_add17_0_cry_3.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_4 (
+	.FCO(ALU_BB_2_add17_0_cry_4_Z),
+	.S(ALU_BB_2_add17[21]),
+	.Y(ALU_BB_2_add17_0_cry_4_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[21]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[4]),
+	.FCI(ALU_BB_2_add17_0_cry_3_Z)
+);
+defparam ALU_BB_2_add17_0_cry_4.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_5 (
+	.FCO(ALU_BB_2_add17_0_cry_5_Z),
+	.S(ALU_BB_2_add17[22]),
+	.Y(ALU_BB_2_add17_0_cry_5_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[22]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[5]),
+	.FCI(ALU_BB_2_add17_0_cry_4_Z)
+);
+defparam ALU_BB_2_add17_0_cry_5.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_6 (
+	.FCO(ALU_BB_2_add17_0_cry_6_Z),
+	.S(ALU_BB_2_add17[23]),
+	.Y(ALU_BB_2_add17_0_cry_6_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[23]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[6]),
+	.FCI(ALU_BB_2_add17_0_cry_5_Z)
+);
+defparam ALU_BB_2_add17_0_cry_6.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_7 (
+	.FCO(ALU_BB_2_add17_0_cry_7_Z),
+	.S(ALU_BB_2_add17[24]),
+	.Y(ALU_BB_2_add17_0_cry_7_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[24]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[7]),
+	.FCI(ALU_BB_2_add17_0_cry_6_Z)
+);
+defparam ALU_BB_2_add17_0_cry_7.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_8 (
+	.FCO(ALU_BB_2_add17_0_cry_8_Z),
+	.S(ALU_BB_2_add17[25]),
+	.Y(ALU_BB_2_add17_0_cry_8_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[25]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[8]),
+	.FCI(ALU_BB_2_add17_0_cry_7_Z)
+);
+defparam ALU_BB_2_add17_0_cry_8.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_9 (
+	.FCO(ALU_BB_2_add17_0_cry_9_Z),
+	.S(ALU_BB_2_add17[26]),
+	.Y(ALU_BB_2_add17_0_cry_9_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[26]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[9]),
+	.FCI(ALU_BB_2_add17_0_cry_8_Z)
+);
+defparam ALU_BB_2_add17_0_cry_9.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_10 (
+	.FCO(ALU_BB_2_add17_0_cry_10_Z),
+	.S(ALU_BB_2_add17[27]),
+	.Y(ALU_BB_2_add17_0_cry_10_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[27]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[10]),
+	.FCI(ALU_BB_2_add17_0_cry_9_Z)
+);
+defparam ALU_BB_2_add17_0_cry_10.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_11 (
+	.FCO(ALU_BB_2_add17_0_cry_11_Z),
+	.S(ALU_BB_2_add17[28]),
+	.Y(ALU_BB_2_add17_0_cry_11_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[28]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[11]),
+	.FCI(ALU_BB_2_add17_0_cry_10_Z)
+);
+defparam ALU_BB_2_add17_0_cry_11.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_12 (
+	.FCO(ALU_BB_2_add17_0_cry_12_Z),
+	.S(ALU_BB_2_add17[29]),
+	.Y(ALU_BB_2_add17_0_cry_12_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[29]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[12]),
+	.FCI(ALU_BB_2_add17_0_cry_11_Z)
+);
+defparam ALU_BB_2_add17_0_cry_12.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_s_14 (
+	.FCO(ALU_BB_2_add17_0_s_14_FCO),
+	.S(ALU_BB_2_add17[31]),
+	.Y(ALU_BB_2_add17_0_s_14_Y),
+	.B(ALU_BB_2_add17_0_0_Z[14]),
+	.C(legup_mult_unsigned_17_17_1_0_result[31]),
+	.D(GND),
+	.A(VCC),
+	.FCI(ALU_BB_2_add17_0_cry_13_Z)
+);
+defparam ALU_BB_2_add17_0_s_14.INIT=20'h46600;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_cry_13 (
+	.FCO(ALU_BB_2_add17_0_cry_13_Z),
+	.S(ALU_BB_2_add17[30]),
+	.Y(ALU_BB_2_add17_0_cry_13_Y),
+	.B(legup_mult_unsigned_17_17_1_0_result[30]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0_Z[13]),
+	.FCI(ALU_BB_2_add17_0_cry_12_Z)
+);
+defparam ALU_BB_2_add17_0_cry_13.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_0 (
+	.FCO(ALU_BB_2_add17_0_0_cry_0_Z),
+	.S(ALU_BB_2_add17_0_0_cry_0_S),
+	.Y(ALU_BB_2_add17_0_0_cry_0_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[0]),
+	.C(GND),
+	.D(GND),
+	.A(ALU_BB_2_add17_0_0),
+	.FCI(GND)
+);
+defparam ALU_BB_2_add17_0_0_cry_0.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_1 (
+	.FCO(ALU_BB_2_add17_0_0_cry_1_Z),
+	.S(ALU_BB_2_add17_0_0_Z[1]),
+	.Y(ALU_BB_2_add17_0_0_cry_1_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[1]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[1]),
+	.FCI(ALU_BB_2_add17_0_0_cry_0_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_1.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_2 (
+	.FCO(ALU_BB_2_add17_0_0_cry_2_Z),
+	.S(ALU_BB_2_add17_0_0_Z[2]),
+	.Y(ALU_BB_2_add17_0_0_cry_2_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[2]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[2]),
+	.FCI(ALU_BB_2_add17_0_0_cry_1_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_2.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_3 (
+	.FCO(ALU_BB_2_add17_0_0_cry_3_Z),
+	.S(ALU_BB_2_add17_0_0_Z[3]),
+	.Y(ALU_BB_2_add17_0_0_cry_3_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[3]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[3]),
+	.FCI(ALU_BB_2_add17_0_0_cry_2_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_3.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_4 (
+	.FCO(ALU_BB_2_add17_0_0_cry_4_Z),
+	.S(ALU_BB_2_add17_0_0_Z[4]),
+	.Y(ALU_BB_2_add17_0_0_cry_4_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[4]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[4]),
+	.FCI(ALU_BB_2_add17_0_0_cry_3_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_4.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_5 (
+	.FCO(ALU_BB_2_add17_0_0_cry_5_Z),
+	.S(ALU_BB_2_add17_0_0_Z[5]),
+	.Y(ALU_BB_2_add17_0_0_cry_5_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[5]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[5]),
+	.FCI(ALU_BB_2_add17_0_0_cry_4_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_5.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_6 (
+	.FCO(ALU_BB_2_add17_0_0_cry_6_Z),
+	.S(ALU_BB_2_add17_0_0_Z[6]),
+	.Y(ALU_BB_2_add17_0_0_cry_6_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[6]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[6]),
+	.FCI(ALU_BB_2_add17_0_0_cry_5_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_6.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_7 (
+	.FCO(ALU_BB_2_add17_0_0_cry_7_Z),
+	.S(ALU_BB_2_add17_0_0_Z[7]),
+	.Y(ALU_BB_2_add17_0_0_cry_7_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[7]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[7]),
+	.FCI(ALU_BB_2_add17_0_0_cry_6_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_7.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_8 (
+	.FCO(ALU_BB_2_add17_0_0_cry_8_Z),
+	.S(ALU_BB_2_add17_0_0_Z[8]),
+	.Y(ALU_BB_2_add17_0_0_cry_8_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[8]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[8]),
+	.FCI(ALU_BB_2_add17_0_0_cry_7_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_8.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_9 (
+	.FCO(ALU_BB_2_add17_0_0_cry_9_Z),
+	.S(ALU_BB_2_add17_0_0_Z[9]),
+	.Y(ALU_BB_2_add17_0_0_cry_9_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[9]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[9]),
+	.FCI(ALU_BB_2_add17_0_0_cry_8_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_9.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_10 (
+	.FCO(ALU_BB_2_add17_0_0_cry_10_Z),
+	.S(ALU_BB_2_add17_0_0_Z[10]),
+	.Y(ALU_BB_2_add17_0_0_cry_10_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[10]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[10]),
+	.FCI(ALU_BB_2_add17_0_0_cry_9_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_10.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_11 (
+	.FCO(ALU_BB_2_add17_0_0_cry_11_Z),
+	.S(ALU_BB_2_add17_0_0_Z[11]),
+	.Y(ALU_BB_2_add17_0_0_cry_11_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[11]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[11]),
+	.FCI(ALU_BB_2_add17_0_0_cry_10_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_11.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_12 (
+	.FCO(ALU_BB_2_add17_0_0_cry_12_Z),
+	.S(ALU_BB_2_add17_0_0_Z[12]),
+	.Y(ALU_BB_2_add17_0_0_cry_12_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[12]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[12]),
+	.FCI(ALU_BB_2_add17_0_0_cry_11_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_12.INIT=20'h555AA;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_s_14 (
+	.FCO(ALU_BB_2_add17_0_0_s_14_FCO),
+	.S(ALU_BB_2_add17_0_0_Z[14]),
+	.Y(ALU_BB_2_add17_0_0_s_14_Y),
+	.B(legup_mult_unsigned_15_17_1_2_result[14]),
+	.C(legup_mult_unsigned_17_15_1_1_result[14]),
+	.D(GND),
+	.A(VCC),
+	.FCI(ALU_BB_2_add17_0_0_cry_13_Z)
+);
+defparam ALU_BB_2_add17_0_0_s_14.INIT=20'h46600;
+// @5:561
+  ARI1 ALU_BB_2_add17_0_0_cry_13 (
+	.FCO(ALU_BB_2_add17_0_0_cry_13_Z),
+	.S(ALU_BB_2_add17_0_0_Z[13]),
+	.Y(ALU_BB_2_add17_0_0_cry_13_Y),
+	.B(legup_mult_unsigned_17_15_1_1_result[13]),
+	.C(GND),
+	.D(GND),
+	.A(legup_mult_unsigned_15_17_1_2_result[13]),
+	.FCI(ALU_BB_2_add17_0_0_cry_12_Z)
+);
+defparam ALU_BB_2_add17_0_0_cry_13.INIT=20'h555AA;
+// @5:640
+  ARI1 for_loop_alu_cpp_24_5_inductionVar_stage0_s_24 (
+	.FCO(for_loop_alu_cpp_24_5_inductionVar_stage0_s_24_FCO),
+	.S(for_loop_alu_cpp_24_5_inductionVar_stage0_s_24_S),
+	.Y(for_loop_alu_cpp_24_5_inductionVar_stage0_s_24_Y),
+	.B(a_read_en_a),
+	.C(GND),
+	.D(GND),
+	.A(VCC),
+	.FCI(VCC)
+);
+defparam for_loop_alu_cpp_24_5_inductionVar_stage0_s_24.INIT=20'h4AA00;
+// @5:640
+  ARI1 \for_loop_alu_cpp_24_5_inductionVar_stage0_cry[0]  (
+	.FCO(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z[0]),
+	.S(for_loop_alu_cpp_24_5_inductionVar_stage0_s[0]),
+	.Y(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Y[0]),
+	.B(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[0]),
+	.C(a_read_en_a),
+	.D(GND),
+	.A(VCC),
+	.FCI(for_loop_alu_cpp_24_5_inductionVar_stage0_s_24_FCO)
+);
+defparam \for_loop_alu_cpp_24_5_inductionVar_stage0_cry[0] .INIT=20'h48800;
+// @5:640
+  ARI1 \for_loop_alu_cpp_24_5_inductionVar_stage0_cry[1]  (
+	.FCO(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z[1]),
+	.S(for_loop_alu_cpp_24_5_inductionVar_stage0_s[1]),
+	.Y(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Y[1]),
+	.B(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[1]),
+	.C(a_read_en_a),
+	.D(GND),
+	.A(VCC),
+	.FCI(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z[0])
+);
+defparam \for_loop_alu_cpp_24_5_inductionVar_stage0_cry[1] .INIT=20'h48800;
+// @5:640
+  ARI1 \for_loop_alu_cpp_24_5_inductionVar_stage0_cry[2]  (
+	.FCO(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z[2]),
+	.S(for_loop_alu_cpp_24_5_inductionVar_stage0_s[2]),
+	.Y(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Y[2]),
+	.B(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[2]),
+	.C(a_read_en_a),
+	.D(GND),
+	.A(VCC),
+	.FCI(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z[1])
+);
+defparam \for_loop_alu_cpp_24_5_inductionVar_stage0_cry[2] .INIT=20'h48800;
+// @5:640
+  ARI1 \for_loop_alu_cpp_24_5_inductionVar_stage0_cry[3]  (
+	.FCO(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z[3]),
+	.S(for_loop_alu_cpp_24_5_inductionVar_stage0_s[3]),
+	.Y(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Y[3]),
+	.B(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[3]),
+	.C(a_read_en_a),
+	.D(GND),
+	.A(VCC),
+	.FCI(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z[2])
+);
+defparam \for_loop_alu_cpp_24_5_inductionVar_stage0_cry[3] .INIT=20'h48800;
+// @5:640
+  ARI1 \for_loop_alu_cpp_24_5_inductionVar_stage0_cry[4]  (
+	.FCO(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z[4]),
+	.S(for_loop_alu_cpp_24_5_inductionVar_stage0_s[4]),
+	.Y(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Y[4]),
+	.B(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[4]),
+	.C(a_read_en_a),
+	.D(GND),
+	.A(VCC),
+	.FCI(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z[3])
+);
+defparam \for_loop_alu_cpp_24_5_inductionVar_stage0_cry[4] .INIT=20'h48800;
+// @5:640
+  ARI1 \for_loop_alu_cpp_24_5_inductionVar_stage0_s[6]  (
+	.FCO(for_loop_alu_cpp_24_5_inductionVar_stage0_s_FCO[6]),
+	.S(for_loop_alu_cpp_24_5_inductionVar_stage0_s_Z[6]),
+	.Y(for_loop_alu_cpp_24_5_inductionVar_stage0_s_Y[6]),
+	.B(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[6]),
+	.C(a_read_en_a),
+	.D(GND),
+	.A(VCC),
+	.FCI(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z[5])
+);
+defparam \for_loop_alu_cpp_24_5_inductionVar_stage0_s[6] .INIT=20'h48800;
+// @5:640
+  ARI1 \for_loop_alu_cpp_24_5_inductionVar_stage0_cry[5]  (
+	.FCO(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z[5]),
+	.S(for_loop_alu_cpp_24_5_inductionVar_stage0_s[5]),
+	.Y(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Y[5]),
+	.B(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[5]),
+	.C(a_read_en_a),
+	.D(GND),
+	.A(VCC),
+	.FCI(for_loop_alu_cpp_24_5_inductionVar_stage0_cry_Z[4])
+);
+defparam \for_loop_alu_cpp_24_5_inductionVar_stage0_cry[5] .INIT=20'h48800;
+// @5:698
+  CFG4 \un1_for_loop_alu_cpp_24_5_num_active_iterations6[0]  (
+	.A(reset),
+	.B(for_loop_alu_cpp_24_5_valid_bit_3_Z),
+	.C(for_loop_alu_cpp_24_5_start_2_Z),
+	.D(for_loop_alu_cpp_24_5_start_Z),
+	.Y(un1_for_loop_alu_cpp_24_5_num_active_iterations6_Z[0])
+);
+defparam \un1_for_loop_alu_cpp_24_5_num_active_iterations6[0] .INIT=16'h3704;
+// @5:472
+  CFG4 \cur_state_RNO[2]  (
+	.A(a_clken),
+	.B(for_loop_alu_cpp_24_5_pipeline_finish_reg_Z),
+	.C(for_loop_alu_cpp_24_5_pipeline_finishing_Z),
+	.D(cur_state_srsts_i_1[2]),
+	.Y(N_226_i)
+);
+defparam \cur_state_RNO[2] .INIT=16'h7500;
+// @5:878
+  CFG4 \result_write_data_a_cZ[49]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[17]),
+	.B(legup_mult_unsigned_17_15_1_1_result[0]),
+	.C(ALU_BB_2_add17_0_0),
+	.D(result_write_en_a),
+	.Y(result_write_data_a[49])
+);
+defparam \result_write_data_a_cZ[49] .INIT=16'h9600;
+// @5:561
+  CFG3 ALU_BB_2_add17_0_axb_0 (
+	.A(ALU_BB_2_add17_0_0),
+	.B(legup_mult_unsigned_17_15_1_1_result[0]),
+	.C(legup_mult_unsigned_17_17_1_0_result[17]),
+	.Y(ALU_BB_2_add17[17])
+);
+defparam ALU_BB_2_add17_0_axb_0.INIT=8'h96;
+// @5:825
+  CFG2 finishce (
+	.A(a_clken),
+	.B(cur_state_Z[1]),
+	.Y(finishce_Z)
+);
+defparam finishce.INIT=4'hD;
+// @5:647
+  CFG2 for_loop_alu_cpp_24_5_inductionVar_stage0_0_sqmuxa (
+	.A(a_read_en_a),
+	.B(reset),
+	.Y(for_loop_alu_cpp_24_5_inductionVar_stage0_0_sqmuxa_Z)
+);
+defparam for_loop_alu_cpp_24_5_inductionVar_stage0_0_sqmuxa.INIT=4'h2;
+// @5:844
+  CFG2 \b_address_a[0]  (
+	.A(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[0]),
+	.B(a_read_en_a),
+	.Y(a_address_a[0])
+);
+defparam \b_address_a[0] .INIT=4'h8;
+// @5:844
+  CFG2 \b_address_a[1]  (
+	.A(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[1]),
+	.B(a_read_en_a),
+	.Y(a_address_a[1])
+);
+defparam \b_address_a[1] .INIT=4'h8;
+// @5:844
+  CFG2 \b_address_a[2]  (
+	.A(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[2]),
+	.B(a_read_en_a),
+	.Y(a_address_a[2])
+);
+defparam \b_address_a[2] .INIT=4'h8;
+// @5:844
+  CFG2 \b_address_a[3]  (
+	.A(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[3]),
+	.B(a_read_en_a),
+	.Y(a_address_a[3])
+);
+defparam \b_address_a[3] .INIT=4'h8;
+// @5:844
+  CFG2 \b_address_a[4]  (
+	.A(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[4]),
+	.B(a_read_en_a),
+	.Y(a_address_a[4])
+);
+defparam \b_address_a[4] .INIT=4'h8;
+// @5:844
+  CFG2 \b_address_a[5]  (
+	.A(a_read_en_a),
+	.B(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[5]),
+	.Y(a_address_a[5])
+);
+defparam \b_address_a[5] .INIT=4'h8;
+// @5:844
+  CFG2 \b_address_a[6]  (
+	.A(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[6]),
+	.B(a_read_en_a),
+	.Y(a_address_a[6])
+);
+defparam \b_address_a[6] .INIT=4'h8;
+// @5:885
+  CFG2 \result_address_a_cZ[6]  (
+	.A(ALU_BB_2_addr18_reg_stage2_Z[9]),
+	.B(result_write_en_a),
+	.Y(result_address_a[6])
+);
+defparam \result_address_a_cZ[6] .INIT=4'h8;
+// @5:885
+  CFG2 \result_address_a_cZ[5]  (
+	.A(ALU_BB_2_addr18_reg_stage2_Z[8]),
+	.B(result_write_en_a),
+	.Y(result_address_a[5])
+);
+defparam \result_address_a_cZ[5] .INIT=4'h8;
+// @5:885
+  CFG2 \result_address_a_cZ[4]  (
+	.A(ALU_BB_2_addr18_reg_stage2_Z[7]),
+	.B(result_write_en_a),
+	.Y(result_address_a[4])
+);
+defparam \result_address_a_cZ[4] .INIT=4'h8;
+// @5:885
+  CFG2 \result_address_a_cZ[3]  (
+	.A(ALU_BB_2_addr18_reg_stage2_Z[6]),
+	.B(result_write_en_a),
+	.Y(result_address_a[3])
+);
+defparam \result_address_a_cZ[3] .INIT=4'h8;
+// @5:885
+  CFG2 \result_address_a_cZ[2]  (
+	.A(ALU_BB_2_addr18_reg_stage2_Z[5]),
+	.B(result_write_en_a),
+	.Y(result_address_a[2])
+);
+defparam \result_address_a_cZ[2] .INIT=4'h8;
+// @5:885
+  CFG2 \result_address_a_cZ[1]  (
+	.A(ALU_BB_2_addr18_reg_stage2_Z[4]),
+	.B(result_write_en_a),
+	.Y(result_address_a[1])
+);
+defparam \result_address_a_cZ[1] .INIT=4'h8;
+// @5:885
+  CFG2 \result_address_a_cZ[0]  (
+	.A(ALU_BB_2_addr18_reg_stage2_Z[3]),
+	.B(result_write_en_a),
+	.Y(result_address_a[0])
+);
+defparam \result_address_a_cZ[0] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[63]  (
+	.A(ALU_BB_2_add17[31]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[63])
+);
+defparam \result_write_data_a_cZ[63] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[62]  (
+	.A(ALU_BB_2_add17[30]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[62])
+);
+defparam \result_write_data_a_cZ[62] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[61]  (
+	.A(ALU_BB_2_add17[29]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[61])
+);
+defparam \result_write_data_a_cZ[61] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[60]  (
+	.A(ALU_BB_2_add17[28]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[60])
+);
+defparam \result_write_data_a_cZ[60] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[59]  (
+	.A(ALU_BB_2_add17[27]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[59])
+);
+defparam \result_write_data_a_cZ[59] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[58]  (
+	.A(ALU_BB_2_add17[26]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[58])
+);
+defparam \result_write_data_a_cZ[58] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[57]  (
+	.A(ALU_BB_2_add17[25]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[57])
+);
+defparam \result_write_data_a_cZ[57] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[56]  (
+	.A(ALU_BB_2_add17[24]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[56])
+);
+defparam \result_write_data_a_cZ[56] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[55]  (
+	.A(ALU_BB_2_add17[23]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[55])
+);
+defparam \result_write_data_a_cZ[55] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[54]  (
+	.A(ALU_BB_2_add17[22]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[54])
+);
+defparam \result_write_data_a_cZ[54] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[53]  (
+	.A(ALU_BB_2_add17[21]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[53])
+);
+defparam \result_write_data_a_cZ[53] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[52]  (
+	.A(ALU_BB_2_add17[20]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[52])
+);
+defparam \result_write_data_a_cZ[52] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[51]  (
+	.A(ALU_BB_2_add17[19]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[51])
+);
+defparam \result_write_data_a_cZ[51] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[50]  (
+	.A(ALU_BB_2_add17[18]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[50])
+);
+defparam \result_write_data_a_cZ[50] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[48]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[16]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[48])
+);
+defparam \result_write_data_a_cZ[48] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[47]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[15]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[47])
+);
+defparam \result_write_data_a_cZ[47] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[46]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[14]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[46])
+);
+defparam \result_write_data_a_cZ[46] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[45]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[13]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[45])
+);
+defparam \result_write_data_a_cZ[45] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[44]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[12]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[44])
+);
+defparam \result_write_data_a_cZ[44] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[43]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[11]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[43])
+);
+defparam \result_write_data_a_cZ[43] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[42]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[10]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[42])
+);
+defparam \result_write_data_a_cZ[42] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[41]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[9]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[41])
+);
+defparam \result_write_data_a_cZ[41] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[40]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[8]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[40])
+);
+defparam \result_write_data_a_cZ[40] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[39]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[7]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[39])
+);
+defparam \result_write_data_a_cZ[39] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[38]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[6]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[38])
+);
+defparam \result_write_data_a_cZ[38] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[37]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[5]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[37])
+);
+defparam \result_write_data_a_cZ[37] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[36]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[4]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[36])
+);
+defparam \result_write_data_a_cZ[36] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[35]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[3]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[35])
+);
+defparam \result_write_data_a_cZ[35] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[34]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[2]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[34])
+);
+defparam \result_write_data_a_cZ[34] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[33]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[1]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[33])
+);
+defparam \result_write_data_a_cZ[33] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[32]  (
+	.A(legup_mult_unsigned_17_17_1_0_result[0]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[32])
+);
+defparam \result_write_data_a_cZ[32] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[31]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[31]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[31])
+);
+defparam \result_write_data_a_cZ[31] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[30]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[30]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[30])
+);
+defparam \result_write_data_a_cZ[30] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[29]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[29]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[29])
+);
+defparam \result_write_data_a_cZ[29] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[28]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[28]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[28])
+);
+defparam \result_write_data_a_cZ[28] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[27]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[27]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[27])
+);
+defparam \result_write_data_a_cZ[27] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[26]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[26]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[26])
+);
+defparam \result_write_data_a_cZ[26] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[25]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[25]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[25])
+);
+defparam \result_write_data_a_cZ[25] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[24]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[24]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[24])
+);
+defparam \result_write_data_a_cZ[24] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[23]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[23]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[23])
+);
+defparam \result_write_data_a_cZ[23] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[22]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[22]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[22])
+);
+defparam \result_write_data_a_cZ[22] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[21]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[21]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[21])
+);
+defparam \result_write_data_a_cZ[21] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[20]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[20]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[20])
+);
+defparam \result_write_data_a_cZ[20] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[19]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[19]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[19])
+);
+defparam \result_write_data_a_cZ[19] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[18]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[18]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[18])
+);
+defparam \result_write_data_a_cZ[18] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[17]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[17]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[17])
+);
+defparam \result_write_data_a_cZ[17] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[16]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[16]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[16])
+);
+defparam \result_write_data_a_cZ[16] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[15]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[15]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[15])
+);
+defparam \result_write_data_a_cZ[15] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[14]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[14]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[14])
+);
+defparam \result_write_data_a_cZ[14] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[13]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[13]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[13])
+);
+defparam \result_write_data_a_cZ[13] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[12]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[12]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[12])
+);
+defparam \result_write_data_a_cZ[12] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[11]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[11]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[11])
+);
+defparam \result_write_data_a_cZ[11] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[10]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[10]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[10])
+);
+defparam \result_write_data_a_cZ[10] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[9]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[9]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[9])
+);
+defparam \result_write_data_a_cZ[9] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[8]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[8]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[8])
+);
+defparam \result_write_data_a_cZ[8] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[7]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[7]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[7])
+);
+defparam \result_write_data_a_cZ[7] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[6]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[6]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[6])
+);
+defparam \result_write_data_a_cZ[6] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[5]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[5]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[5])
+);
+defparam \result_write_data_a_cZ[5] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[4]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[4]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[4])
+);
+defparam \result_write_data_a_cZ[4] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[3]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[3]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[3])
+);
+defparam \result_write_data_a_cZ[3] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[2]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[2]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[2])
+);
+defparam \result_write_data_a_cZ[2] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[1]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[1]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[1])
+);
+defparam \result_write_data_a_cZ[1] .INIT=4'h8;
+// @5:878
+  CFG2 \result_write_data_a_cZ[0]  (
+	.A(ALU_BB_2_add_reg_stage2_Z[0]),
+	.B(result_write_en_a),
+	.Y(result_write_data_a[0])
+);
+defparam \result_write_data_a_cZ[0] .INIT=4'h8;
+// @5:692
+  CFG4 for_loop_alu_cpp_24_5_pipeline_finishing_2 (
+	.A(for_loop_alu_cpp_24_5_valid_bit_3_Z),
+	.B(for_loop_alu_cpp_24_5_num_active_iterations_Z[2]),
+	.C(for_loop_alu_cpp_24_5_num_active_iterations_Z[0]),
+	.D(for_loop_alu_cpp_24_5_num_active_iterations_Z[1]),
+	.Y(for_loop_alu_cpp_24_5_pipeline_finishing_2_Z)
+);
+defparam for_loop_alu_cpp_24_5_pipeline_finishing_2.INIT=16'h0020;
+// @5:653
+  CFG4 for_loop_alu_cpp_24_5_pipeline_exit_cond_3 (
+	.A(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[6]),
+	.B(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[4]),
+	.C(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[3]),
+	.D(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[2]),
+	.Y(for_loop_alu_cpp_24_5_pipeline_exit_cond_3_Z)
+);
+defparam for_loop_alu_cpp_24_5_pipeline_exit_cond_3.INIT=16'h0002;
+// @5:623
+  CFG3 un1_for_loop_alu_cpp_24_5_activate_pipeline (
+	.A(for_loop_alu_cpp_24_5_active_Z),
+	.B(start),
+	.C(cur_state_i_Z[0]),
+	.Y(un1_for_loop_alu_cpp_24_5_activate_pipeline_Z)
+);
+defparam un1_for_loop_alu_cpp_24_5_activate_pipeline.INIT=8'h04;
+// @5:472
+  CFG4 \cur_state_nss_i_i[0]  (
+	.A(reset),
+	.B(start),
+	.C(a_clken),
+	.D(cur_state_Z[1]),
+	.Y(cur_state_srsts_i_1[2])
+);
+defparam \cur_state_nss_i_i[0] .INIT=16'h0054;
+// @5:117
+  CFG2 un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI6KQA8 (
+	.A(un1_for_loop_alu_cpp_24_5_activate_pipeline_Z),
+	.B(a_read_en_a),
+	.Y(for_loop_alu_cpp_24_5_inductionVar_stage0e)
+);
+defparam un1_for_loop_alu_cpp_24_5_activate_pipeline_RNI6KQA8.INIT=4'hE;
+// @5:653
+  CFG4 for_loop_alu_cpp_24_5_pipeline_exit_cond (
+	.A(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[0]),
+	.B(for_loop_alu_cpp_24_5_inductionVar_stage0_Z[1]),
+	.C(a_address_a[5]),
+	.D(for_loop_alu_cpp_24_5_pipeline_exit_cond_3_Z),
+	.Y(for_loop_alu_cpp_24_5_pipeline_exit_cond_Z)
+);
+defparam for_loop_alu_cpp_24_5_pipeline_exit_cond.INIT=16'h8000;
+// @5:692
+  CFG3 for_loop_alu_cpp_24_5_pipeline_finishing (
+	.A(for_loop_alu_cpp_24_5_pipeline_exit_cond_Z),
+	.B(for_loop_alu_cpp_24_5_epilogue_Z),
+	.C(for_loop_alu_cpp_24_5_pipeline_finishing_2_Z),
+	.Y(for_loop_alu_cpp_24_5_pipeline_finishing_Z)
+);
+defparam for_loop_alu_cpp_24_5_pipeline_finishing.INIT=8'h1F;
+// @5:617
+  CFG4 for_loop_alu_cpp_24_5_start_2 (
+	.A(for_loop_alu_cpp_24_5_epilogue_Z),
+	.B(for_loop_alu_cpp_24_5_active_Z),
+	.C(un1_for_loop_alu_cpp_24_5_activate_pipeline_Z),
+	.D(for_loop_alu_cpp_24_5_pipeline_exit_cond_Z),
+	.Y(for_loop_alu_cpp_24_5_start_2_Z)
+);
+defparam for_loop_alu_cpp_24_5_start_2.INIT=16'hF0F4;
+// @5:704
+  CFG3 for_loop_alu_cpp_24_5_num_active_iterations_0_sqmuxa (
+	.A(reset),
+	.B(for_loop_alu_cpp_24_5_valid_bit_3_Z),
+	.C(for_loop_alu_cpp_24_5_start_2_Z),
+	.Y(for_loop_alu_cpp_24_5_num_active_iterations_0_sqmuxa_Z)
+);
+defparam for_loop_alu_cpp_24_5_num_active_iterations_0_sqmuxa.INIT=8'h04;
+// @5:117
+  CFG4 for_loop_alu_cpp_24_5_epilogue_RNO (
+	.A(for_loop_alu_cpp_24_5_pipeline_exit_cond_Z),
+	.B(for_loop_alu_cpp_24_5_pipeline_finishing_Z),
+	.C(reset),
+	.D(for_loop_alu_cpp_24_5_active_Z),
+	.Y(un1_for_loop_alu_cpp_24_5_epilogue_1_sqmuxa_or)
+);
+defparam for_loop_alu_cpp_24_5_epilogue_RNO.INIT=16'hFBF3;
+// @5:117
+  CFG3 for_loop_alu_cpp_24_5_active_RNO (
+	.A(reset),
+	.B(un1_for_loop_alu_cpp_24_5_activate_pipeline_Z),
+	.C(for_loop_alu_cpp_24_5_pipeline_finishing_Z),
+	.Y(un1_for_loop_alu_cpp_24_5_active_1_sqmuxa_or)
+);
+defparam for_loop_alu_cpp_24_5_active_RNO.INIT=8'hEF;
+// @5:680
+  CFG3 for_loop_alu_cpp_24_5_epilogue_0_sqmuxa (
+	.A(for_loop_alu_cpp_24_5_active_Z),
+	.B(for_loop_alu_cpp_24_5_pipeline_exit_cond_Z),
+	.C(for_loop_alu_cpp_24_5_pipeline_finishing_Z),
+	.Y(for_loop_alu_cpp_24_5_epilogue_0_sqmuxa_Z)
+);
+defparam for_loop_alu_cpp_24_5_epilogue_0_sqmuxa.INIT=8'h80;
+// @5:618
+  CFG2 for_loop_alu_cpp_24_5_start (
+	.A(for_loop_alu_cpp_24_5_start_2_Z),
+	.B(reset),
+	.Y(for_loop_alu_cpp_24_5_start_Z)
+);
+defparam for_loop_alu_cpp_24_5_start.INIT=4'h2;
+// @5:714
+  CFG3 for_loop_alu_cpp_24_5_pipeline_finish_reg_3 (
+	.A(for_loop_alu_cpp_24_5_pipeline_finishing_Z),
+	.B(for_loop_alu_cpp_24_5_pipeline_finish_reg_Z),
+	.C(un1_for_loop_alu_cpp_24_5_activate_pipeline_Z),
+	.Y(for_loop_alu_cpp_24_5_pipeline_finish_reg_3_Z)
+);
+defparam for_loop_alu_cpp_24_5_pipeline_finish_reg_3.INIT=8'h0D;
+// @5:472
+  CFG3 \cur_state_srsts_0_a2[1]  (
+	.A(for_loop_alu_cpp_24_5_pipeline_finishing_Z),
+	.B(for_loop_alu_cpp_24_5_pipeline_finish_reg_Z),
+	.C(a_clken),
+	.Y(N_235)
+);
+defparam \cur_state_srsts_0_a2[1] .INIT=8'hD0;
+// @5:698
+  CFG2 \un1_for_loop_alu_cpp_24_5_num_active_iterations_0_1.SUM[0]  (
+	.A(un1_for_loop_alu_cpp_24_5_num_active_iterations6_Z[0]),
+	.B(for_loop_alu_cpp_24_5_num_active_iterations_Z[0]),
+	.Y(SUM[0])
+);
+defparam \un1_for_loop_alu_cpp_24_5_num_active_iterations_0_1.SUM[0] .INIT=4'h6;
+// @5:698
+  CFG4 \un1_for_loop_alu_cpp_24_5_num_active_iterations_0_1.SUM[1]  (
+	.A(for_loop_alu_cpp_24_5_num_active_iterations_Z[0]),
+	.B(for_loop_alu_cpp_24_5_num_active_iterations_Z[1]),
+	.C(un1_for_loop_alu_cpp_24_5_num_active_iterations6_Z[0]),
+	.D(for_loop_alu_cpp_24_5_num_active_iterations_0_sqmuxa_Z),
+	.Y(SUM[1])
+);
+defparam \un1_for_loop_alu_cpp_24_5_num_active_iterations_0_1.SUM[1] .INIT=16'h936C;
+// @5:698
+  CFG4 \un1_for_loop_alu_cpp_24_5_num_active_iterations_0_1.CO1  (
+	.A(for_loop_alu_cpp_24_5_num_active_iterations_Z[0]),
+	.B(for_loop_alu_cpp_24_5_num_active_iterations_Z[1]),
+	.C(un1_for_loop_alu_cpp_24_5_num_active_iterations6_Z[0]),
+	.D(for_loop_alu_cpp_24_5_num_active_iterations_0_sqmuxa_Z),
+	.Y(CO1)
+);
+defparam \un1_for_loop_alu_cpp_24_5_num_active_iterations_0_1.CO1 .INIT=16'hEE80;
+// @5:698
+  CFG3 \un1_for_loop_alu_cpp_24_5_num_active_iterations_0_1.SUM[2]  (
+	.A(for_loop_alu_cpp_24_5_num_active_iterations_Z[2]),
+	.B(for_loop_alu_cpp_24_5_num_active_iterations_0_sqmuxa_Z),
+	.C(CO1),
+	.Y(SUM[2])
+);
+defparam \un1_for_loop_alu_cpp_24_5_num_active_iterations_0_1.SUM[2] .INIT=8'h96;
+// @5:421
+  ALU_legup_mult_17s_17s_34s_1s_UNSIGNED_0s legup_mult_unsigned_17_17_1_0 (
+	.legup_mult_unsigned_17_17_1_0_result(legup_mult_unsigned_17_17_1_0_result[31:0]),
+	.b_read_data_a(b_read_data_a[16:0]),
+	.a_read_data_a(a_read_data_a[16:0]),
+	.reset_i(reset_i),
+	.N_232_i(N_232_i),
+	.clk(clk)
+);
+// @5:438
+  ALU_legup_mult_17s_15s_32s_1s_UNSIGNED_0s legup_mult_unsigned_17_15_1_1 (
+	.legup_mult_unsigned_17_15_1_1_result(legup_mult_unsigned_17_15_1_1_result[14:0]),
+	.b_read_data_a(b_read_data_a[16:0]),
+	.a_read_data_a(a_read_data_a[31:17]),
+	.reset_i(reset_i),
+	.N_232_i(N_232_i),
+	.clk(clk)
+);
+// @5:455
+  ALU_legup_mult_15s_17s_32s_1s_UNSIGNED_0s legup_mult_unsigned_15_17_1_2 (
+	.legup_mult_unsigned_15_17_1_2_result(legup_mult_unsigned_15_17_1_2_result[14:1]),
+	.b_read_data_a(b_read_data_a[31:17]),
+	.a_read_data_a(a_read_data_a[16:0]),
+	.a_clken(a_clken),
+	.reset(reset),
+	.N_232_i(N_232_i),
+	.ALU_BB_2_add17_0_0(ALU_BB_2_add17_0_0),
+	.reset_i(reset_i),
+	.clk(clk)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+endmodule /* ALU_ALU */
+
+module ALU_top (
+  clk,
+  reset,
+  start,
+  ready,
+  finish,
+  a_clken,
+  a_read_en_a,
+  a_address_a,
+  a_read_data_a,
+  a_read_en_b,
+  a_address_b,
+  a_read_data_b,
+  b_clken,
+  b_read_en_a,
+  b_address_a,
+  b_read_data_a,
+  b_read_en_b,
+  b_address_b,
+  b_read_data_b,
+  result_clken,
+  result_write_en_a,
+  result_write_data_a,
+  result_read_en_a,
+  result_address_a,
+  result_read_data_a,
+  result_write_en_b,
+  result_write_data_b,
+  result_read_en_b,
+  result_address_b,
+  result_read_data_b
+)
+;
+input clk ;
+input reset ;
+input start ;
+output ready ;
+output finish ;
+output a_clken ;
+output a_read_en_a ;
+output [6:0] a_address_a ;
+input [31:0] a_read_data_a ;
+output a_read_en_b ;
+output [6:0] a_address_b ;
+input [31:0] a_read_data_b ;
+output b_clken ;
+output b_read_en_a ;
+output [6:0] b_address_a ;
+input [31:0] b_read_data_a ;
+output b_read_en_b ;
+output [6:0] b_address_b ;
+input [31:0] b_read_data_b ;
+output result_clken ;
+output result_write_en_a ;
+output [63:0] result_write_data_a ;
+output result_read_en_a ;
+output [6:0] result_address_a ;
+input [63:0] result_read_data_a ;
+output result_write_en_b ;
+output [63:0] result_write_data_b ;
+output result_read_en_b ;
+output [6:0] result_address_b ;
+input [63:0] result_read_data_b ;
+wire clk ;
+wire reset ;
+wire start ;
+wire ready ;
+wire finish ;
+wire a_clken ;
+wire a_read_en_a ;
+wire a_read_en_b ;
+wire b_clken ;
+wire b_read_en_a ;
+wire b_read_en_b ;
+wire result_clken ;
+wire result_write_en_a ;
+wire result_read_en_a ;
+wire result_write_en_b ;
+wire result_read_en_b ;
+wire NN_1 ;
+wire GND ;
+wire VCC ;
+  CLKINT I_1 (
+	.Y(NN_1),
+	.A(clk)
+);
+// @5:117
+  ALU_ALU ALU_inst (
+	.result_write_data_a(result_write_data_a[63:0]),
+	.result_address_a(result_address_a[6:0]),
+	.a_address_a(a_address_a[6:0]),
+	.a_read_data_a(a_read_data_a[31:0]),
+	.b_read_data_a(b_read_data_a[31:0]),
+	.cur_state_i_i_0(ready),
+	.start(start),
+	.finish_1z(finish),
+	.a_clken(result_clken),
+	.result_write_en_a(result_write_en_a),
+	.a_read_en_a(b_read_en_a),
+	.clk(NN_1),
+	.reset(reset)
+);
+  GND GND_Z (
+	.Y(GND)
+);
+  VCC VCC_Z (
+	.Y(VCC)
+);
+assign a_clken = result_clken;
+assign a_read_en_a = b_read_en_a;
+assign a_read_en_b = GND;
+assign a_address_b[0] = GND;
+assign a_address_b[1] = GND;
+assign a_address_b[2] = GND;
+assign a_address_b[3] = GND;
+assign a_address_b[4] = GND;
+assign a_address_b[5] = GND;
+assign a_address_b[6] = GND;
+assign b_clken = result_clken;
+assign b_address_a[0] = a_address_a[0];
+assign b_address_a[1] = a_address_a[1];
+assign b_address_a[2] = a_address_a[2];
+assign b_address_a[3] = a_address_a[3];
+assign b_address_a[4] = a_address_a[4];
+assign b_address_a[5] = a_address_a[5];
+assign b_address_a[6] = a_address_a[6];
+assign b_read_en_b = GND;
+assign b_address_b[0] = GND;
+assign b_address_b[1] = GND;
+assign b_address_b[2] = GND;
+assign b_address_b[3] = GND;
+assign b_address_b[4] = GND;
+assign b_address_b[5] = GND;
+assign b_address_b[6] = GND;
+assign result_read_en_a = GND;
+assign result_write_en_b = GND;
+assign result_write_data_b[0] = GND;
+assign result_write_data_b[1] = GND;
+assign result_write_data_b[2] = GND;
+assign result_write_data_b[3] = GND;
+assign result_write_data_b[4] = GND;
+assign result_write_data_b[5] = GND;
+assign result_write_data_b[6] = GND;
+assign result_write_data_b[7] = GND;
+assign result_write_data_b[8] = GND;
+assign result_write_data_b[9] = GND;
+assign result_write_data_b[10] = GND;
+assign result_write_data_b[11] = GND;
+assign result_write_data_b[12] = GND;
+assign result_write_data_b[13] = GND;
+assign result_write_data_b[14] = GND;
+assign result_write_data_b[15] = GND;
+assign result_write_data_b[16] = GND;
+assign result_write_data_b[17] = GND;
+assign result_write_data_b[18] = GND;
+assign result_write_data_b[19] = GND;
+assign result_write_data_b[20] = GND;
+assign result_write_data_b[21] = GND;
+assign result_write_data_b[22] = GND;
+assign result_write_data_b[23] = GND;
+assign result_write_data_b[24] = GND;
+assign result_write_data_b[25] = GND;
+assign result_write_data_b[26] = GND;
+assign result_write_data_b[27] = GND;
+assign result_write_data_b[28] = GND;
+assign result_write_data_b[29] = GND;
+assign result_write_data_b[30] = GND;
+assign result_write_data_b[31] = GND;
+assign result_write_data_b[32] = GND;
+assign result_write_data_b[33] = GND;
+assign result_write_data_b[34] = GND;
+assign result_write_data_b[35] = GND;
+assign result_write_data_b[36] = GND;
+assign result_write_data_b[37] = GND;
+assign result_write_data_b[38] = GND;
+assign result_write_data_b[39] = GND;
+assign result_write_data_b[40] = GND;
+assign result_write_data_b[41] = GND;
+assign result_write_data_b[42] = GND;
+assign result_write_data_b[43] = GND;
+assign result_write_data_b[44] = GND;
+assign result_write_data_b[45] = GND;
+assign result_write_data_b[46] = GND;
+assign result_write_data_b[47] = GND;
+assign result_write_data_b[48] = GND;
+assign result_write_data_b[49] = GND;
+assign result_write_data_b[50] = GND;
+assign result_write_data_b[51] = GND;
+assign result_write_data_b[52] = GND;
+assign result_write_data_b[53] = GND;
+assign result_write_data_b[54] = GND;
+assign result_write_data_b[55] = GND;
+assign result_write_data_b[56] = GND;
+assign result_write_data_b[57] = GND;
+assign result_write_data_b[58] = GND;
+assign result_write_data_b[59] = GND;
+assign result_write_data_b[60] = GND;
+assign result_write_data_b[61] = GND;
+assign result_write_data_b[62] = GND;
+assign result_write_data_b[63] = GND;
+assign result_read_en_b = GND;
+assign result_address_b[0] = GND;
+assign result_address_b[1] = GND;
+assign result_address_b[2] = GND;
+assign result_address_b[3] = GND;
+assign result_address_b[4] = GND;
+assign result_address_b[5] = GND;
+assign result_address_b[6] = GND;
+endmodule /* ALU_top */
+

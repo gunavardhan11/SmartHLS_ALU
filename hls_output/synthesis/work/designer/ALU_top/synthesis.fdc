@@ -1,0 +1,7 @@
+# Microchip Technology Inc.
+# Date: 2026-Feb-06 13:27:36
+# This file was generated based on the following SDC source files:
+#   C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/synthesis/work.sdc
+#
+
+create_clock -name {clk} -period 10 [ get_ports { clk } ]

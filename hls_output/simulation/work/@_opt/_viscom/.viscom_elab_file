@@ -1,0 +1,1 @@
+C:/Users/I77500/Libero_2025p1/Libero_SoC_2025.1/Libero_SoC/QuestaSim_Pro/win64/VisualizerRls/bin/viscom.exe -nolock -quiet -jmem_size 786432 work.cosim_tb -quiet -auto_acc_if_foreign -work work -suppress 8607,2249,2685,2718,3017,3722,12110,8891,14423 -allow_unnamed -o _opt -id 1-c0a5e86a8119-69859ea6-1e5-288

@@ -1,0 +1,102 @@
+
+                               Synplify Pro (R) 
+
+                 Version V-2023.09M-5 for win64 - Apr 29, 2025 
+
+                    Copyright (c) 1988 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Starting:    C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\bin64\mbin\synbatch.exe
+Install:     C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+Hostname:    HYD-LT-I77500A
+Date:        Fri Feb  6 13:27:37 2026
+Version:     V-2023.09M-5
+
+Arguments:   -product synplify_base -licensetype synplifypro_actel -batch -log synplify.log ALU_top_syn.tcl
+ProductType: synplify_pro
+
+License checkout: synplifypro_actel
+License: synplifypro_actel from server wilkie 
+Licensed Vendor: actel
+License Option: actel_oem
+
+Running in Vendor Mode
+
+
+Implementation not found: synthesis
+TCL script complete: "C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/synthesis/work/synthesis/ALU_top_user.tcl"
+log file: "C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\ALU_top.srr"
+Running: synthesis in foreground
+
+Running ALU_top_syn|synthesis
+
+Running Flow: compile (Compile) on ALU_top_syn|synthesis
+# Fri Feb  6 13:27:37 2026
+
+Running Flow: compile_flow (Compile Process) on ALU_top_syn|synthesis
+# Fri Feb  6 13:27:37 2026
+
+Running: compiler (Compile Input) on ALU_top_syn|synthesis
+# Fri Feb  6 13:27:37 2026
+Copied C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\synwork\ALU_top_comp.srs to C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\ALU_top.srs
+
+compiler completed
+# Fri Feb  6 13:27:49 2026
+
+Return Code: 0
+Run Time:00h:00m:11s
+
+Running: multi_srs_gen (Multi-srs Generator) on ALU_top_syn|synthesis
+# Fri Feb  6 13:27:49 2026
+
+multi_srs_gen completed
+# Fri Feb  6 13:27:49 2026
+
+Return Code: 0
+Run Time:00h:00m:00s
+Copied C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\synwork\ALU_top_mult.srs to C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\ALU_top.srs
+Complete: Compile Process on ALU_top_syn|synthesis
+
+Running: premap (Premap) on ALU_top_syn|synthesis
+# Fri Feb  6 13:27:49 2026
+
+premap completed
+# Fri Feb  6 13:27:54 2026
+
+Return Code: 0
+Run Time:00h:00m:05s
+Complete: Compile on ALU_top_syn|synthesis
+
+Running Flow: map (Map) on ALU_top_syn|synthesis
+# Fri Feb  6 13:27:54 2026
+License granted for 4 parallel jobs
+
+Running: fpga_mapper (Map & Optimize) on ALU_top_syn|synthesis
+# Fri Feb  6 13:27:54 2026
+Copied C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\synwork\ALU_top_m.srm to C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\ALU_top.srm
+
+fpga_mapper completed
+# Fri Feb  6 13:28:03 2026
+
+Return Code: 0
+Run Time:00h:00m:09s
+Complete: Map on ALU_top_syn|synthesis
+Complete: Logic Synthesis on ALU_top_syn|synthesis
+Copied C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\ALU_top.srr to C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\backup\ALU_top.srr
+TCL script complete: "ALU_top_syn.tcl"
+exit status=0
+exit status=0
+License checkin: synplifypro_actel

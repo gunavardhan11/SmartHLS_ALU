@@ -1,0 +1,116 @@
+# Fri Feb  6 13:27:50 2026
+
+
+Copyright (C) 1994-2023 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: V-2023.09M-5
+Install: C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro
+OS: Windows 10 or later
+Hostname: HYD-LT-I77500A
+
+Implementation : synthesis
+Synopsys Microchip Technology Pre-mapping, Version map202309act, Build 395R, Built Apr 29 2025 06:36:49, @
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 199MB peak: 199MB)
+
+
+Done reading skeleton netlist (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 203MB peak: 214MB)
+
+Reading constraint file: C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\designer\ALU_top\synthesis.fdc
+@L: C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\ALU_top_scck.rpt 
+See clock summary report "C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\ALU_top_scck.rpt"
+@N: MF472 |Synthesis running in Automatic Compile Point mode
+@N: MF474 |No compile point is identified in Automatic Compile Point mode
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF667 |Clock conversion disabled. (Command "set_option -fix_gated_and_generated_clocks 0" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 207MB peak: 214MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:01s; Memory used current: 207MB peak: 214MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 209MB peak: 214MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 209MB peak: 214MB)
+
+
+Vector Gate Optimization Enabled: Optimizing  Partial Hanging Logic. 
+NConnInternalConnection caching is on
+@N: FX1171 :"c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v":1121:30:1121:30|Found instance ALU_inst.legup_mult_unsigned_17_17_1_0.genblk1.legup_mult_pipelined_inst.genblk1.result_reg[1][33:0] with reset/set having higher priority than enable. Selected technology supports register with enable having higher priority than reset/set. Adding glue logic to resolve priority. 
+@N: FX1171 :"c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v":1121:30:1121:30|Found instance ALU_inst.legup_mult_unsigned_17_15_1_1.genblk1.legup_mult_pipelined_inst.genblk1.result_reg[1][31:0] with reset/set having higher priority than enable. Selected technology supports register with enable having higher priority than reset/set. Adding glue logic to resolve priority. 
+@N: FX1171 :"c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v":1121:30:1121:30|Found instance ALU_inst.legup_mult_unsigned_15_17_1_2.genblk1.legup_mult_pipelined_inst.genblk1.result_reg[1][31:0] with reset/set having higher priority than enable. Selected technology supports register with enable having higher priority than reset/set. Adding glue logic to resolve priority. 
+@N: FX1171 :"c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v":676:0:676:5|Found instance ALU_inst.for_loop_alu_cpp_24_5_epilogue with reset/set having higher priority than enable. Selected technology supports register with enable having higher priority than reset/set. Adding glue logic to resolve priority. 
+@N: FX1171 :"c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v":655:0:655:5|Found instance ALU_inst.for_loop_alu_cpp_24_5_active with reset/set having higher priority than enable. Selected technology supports register with enable having higher priority than reset/set. Adding glue logic to resolve priority. 
+@N: FX1171 :"c:\users\i77500\hls_pedro\tests\alu\work\hls_output\rtl\work_alu.v":825:0:825:5|Found instance ALU_inst.finish with reset/set having higher priority than enable. Selected technology supports register with enable having higher priority than reset/set. Adding glue logic to resolve priority. 
+
+Starting HSTDM IP insertion (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:01s; Memory used current: 264MB peak: 264MB)
+
+
+Finished HSTDM IP insertion (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 264MB peak: 264MB)
+
+
+Started DisTri Cleanup (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 264MB peak: 264MB)
+
+
+Finished DisTri Cleanup (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 264MB peak: 265MB)
+
+@N: FP130 |Promoting Net clk on CLKINT  I_1 
+@N: FX1184 |Applying syn_allowed_resources blockrams=952,dsps=924 on top level netlist ALU_top 
+
+Finished netlist restructuring (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:02s; Memory used current: 266MB peak: 266MB)
+
+
+
+Clock Summary
+******************
+
+          Start     Requested     Requested     Clock        Clock                Clock
+Level     Clock     Frequency     Period        Type         Group                Load 
+---------------------------------------------------------------------------------------
+0 -       clk       100.0 MHz     10.000        declared     default_clkgroup     165  
+=======================================================================================
+
+
+
+Clock Load Summary
+***********************
+
+          Clock     Source        Clock Pin                                        Non-clock Pin     Non-clock Pin
+Clock     Load      Pin           Seq Example                                      Seq Example       Comb Example 
+------------------------------------------------------------------------------------------------------------------
+clk       165       clk(port)     ALU_inst.for_loop_alu_cpp_24_5_valid_bit_2.C     -                 I_1.A(CLKINT)
+==================================================================================================================
+
+@N: FX1143 |Skipping assigning INTERNAL_VREF to iobanks, because the table of mapping from pin to iobank is not initialized.
+Finished Pre Mapping Phase.
+@N: BN225 |Writing default property annotation file C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\ALU_top.sap.
+
+Starting constraint checker (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 267MB peak: 267MB)
+
+Encoding state machine cur_state[2:0] (in view: work.ALU_ALU(verilog))
+original code -> new code
+   00 -> 000
+   01 -> 011
+   10 -> 101
+
+Finished constraint checker preprocessing (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 268MB peak: 268MB)
+
+
+Finished constraint checker (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 268MB peak: 269MB)
+
+Pre-mapping successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:03s; Memory used current: 179MB peak: 269MB)
+
+Process took 0h:00m:04s realtime, 0h:00m:04s cputime
+# Fri Feb  6 13:27:54 2026
+
+###########################################################]

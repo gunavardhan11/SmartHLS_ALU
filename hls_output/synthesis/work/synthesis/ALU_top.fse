@@ -1,0 +1,10 @@
+
+fsm_encoding {547204721} onehot
+
+fsm_state_encoding {547204721} LEGUP_0 {000}
+
+fsm_state_encoding {547204721} LEGUP_F_ALU_BB_1_1 {011}
+
+fsm_state_encoding {547204721} LEGUP_pipeline_wait_for_loop_alu_cpp_24_5_2 {101}
+
+fsm_registers {547204721} {cur_state[2]}  {cur_state[1]}  {cur_state_i[0]} 

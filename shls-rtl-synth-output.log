@@ -1,0 +1,93 @@
+Info: Running the following targets: rtl_synth
+----------------------------------------------------------------------------
+Smart High-Level Synthesis Tool Version 2025.1
+Copyright (c) 2015-2025 Microchip Technology Inc. All Rights Reserved.
+For support, please visit https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=techsupport&redirect=true&version=latest.
+Date: Fri Feb  6 13:26:57 2026
+----------------------------------------------------------------------------
+Info: Checking for Libero license.
+Info: Libero license found.
+Console Mode = TCL_BEGIN: C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\SmartHLS\SmartHLS\examples\setup_proj_libero.tcl
+
+Fetching device info...
+
+Creating new Libero project in C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/synthesis/work/
+
+Info: This version of Libero supports only the enhanced constraint flow.
+The work project was created.
+Linking constraints file:
+
+    work.sdc
+
+Linking Verilog files:
+
+    ../rtl/work_ALU.v
+
+Building design hierarchy...
+
+Reading file 'C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v'.
+Configuring synthesis tool...
+
+Saving and closing the project...
+
+The work project was closed.
+TCL_END: C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\SmartHLS\SmartHLS\examples\setup_proj_libero.tcl
+
+The Execute Script command succeeded.
+Console Mode = TCL_BEGIN: C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\SmartHLS\SmartHLS\examples\synthesize_libero.tcl
+
+Reading file 'C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v'.
+The work project was opened.
+INFO: The option "Abort flow if errors are found in SDC" is turned ON in Project Settings> Design flow page. The Synthesis tool will fail if errors are found in associated SDC files. Please uncheck the option to ignore the errors and continue running the tool
+
+Info: Active implementation is 'synthesis'
+Starting Synplify Pro ME...
+
+
+===============================================================================.
+
+
+
+Info: Global design data: 
+
+      Total globals:                       1 
+
+      Globals that cannot be demoted:      0 
+
+      Globals considered for demotion:     1 
+
+
+
+
+
+Info: List of globals considered for demotion: 
+
+    CLK    ASYN   DATA   Instance Name 
+
+    ---    ----   ----   ------------- 
+
+    70     0      0      'I_1' 
+
+
+
+Info: Demotion information: 
+
+Info: [127205381]:  CMPPF_302: Added 0 row global instances.
+
+Info: [127205382]:  CMPPF_303: Deleted 0 global instances.
+
+
+
+===============================================================================.
+
+
+
+Info: [127205590]:  BLK014: Adding interface buffers. Port processed: 442, Added buffers: 250.
+
+Synthesis completed.
+Info: Successfully wrote HDL file 'C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/synthesis/work/synthesis/ALU_top.v'
+
+TCL_END: C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\SmartHLS\SmartHLS\examples\synthesize_libero.tcl
+
+The Execute Script command succeeded.
+The work project was closed.

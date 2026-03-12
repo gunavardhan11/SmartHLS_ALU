@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<SynplifyOutput>
+	<result>Success</result>
+	<design>ALU_top</design>
+	<target_verilog>C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\ALU_top.vm</target_verilog>
+</SynplifyOutput>

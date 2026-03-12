@@ -1,0 +1,85 @@
+{
+"Synplify Pro (R) Job Log" : {
+	"Date" : "13:28:03    06-Feb-2026",
+	"Working Directory" : "C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/synthesis/work/synthesis",
+	"Install" : "C:/Users/I77500/Libero_2025p1/Libero_SoC_2025.1/Libero_SoC/Synplify_Pro"
+},
+"synthesis" :{
+   "Job Flow" : "Sequential",
+   "Start Time" : "13:27:37",
+   "Runtime" : "26s",
+   "Executable Run Time" : "25s",
+   "synthesis" : {
+      "Job Flow" : "Sequential",
+      "Start Time" : "13:27:37",
+      "Runtime" : "26s",
+      "Executable Run Time" : "25s",
+      "compile" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "13:27:37",
+         "Runtime" : "17s",
+         "Executable Run Time" : "16s",
+         "compile_flow" : {
+            "Job Flow" : "Sequential",
+            "Start Time" : "13:27:37",
+            "Runtime" : "12s",
+            "Executable Run Time" : "11s",
+            "compiler" : {
+               "executable" : "bin64/c_hdl.exe",
+               "Run Directory" : "C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/synthesis/work/synthesis",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Has Errors" : "no",
+               "Run Start Time" : "13:27:37",
+               "Run Time" : "12s",
+               "Exe Run Time" : "11s",
+               "Memory Usage" : "-",
+               "Up-to-date (run skipped)" : "no"
+            },
+            "multi_srs_gen" : {
+               "executable" : "bin64/syn_nfilter.exe",
+               "Run Directory" : "C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/synthesis/work/synthesis",
+               "Run State" : "Complete",
+               "Return Code" : "0",
+               "Has Errors" : "no",
+               "Run Start Time" : "13:27:49",
+               "Run Time" : "00s",
+               "Exe Run Time" : "00s",
+               "Memory Usage" : "-",
+               "Up-to-date (run skipped)" : "no"
+            }
+         },
+         "premap" : {
+            "executable" : "bin64/m_generic.exe",
+            "Run Directory" : "C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/synthesis/work/synthesis",
+            "Run State" : "Complete",
+            "Return Code" : "0",
+            "Has Errors" : "no",
+            "Run Start Time" : "13:27:49",
+            "Run Time" : "05s",
+            "Exe Run Time" : "05s",
+            "Memory Usage" : "-",
+            "Up-to-date (run skipped)" : "no"
+         }
+      },
+      "map" : {
+         "Job Flow" : "Sequential",
+         "Start Time" : "13:27:54",
+         "Runtime" : "09s",
+         "Executable Run Time" : "09s",
+         "fpga_mapper" : {
+            "executable" : "bin64/m_generic.exe",
+            "Run Directory" : "C:/Users/I77500/HLS_Pedro/tests/ALU/work/hls_output/synthesis/work/synthesis",
+            "Run State" : "Complete",
+            "Return Code" : "0",
+            "Has Errors" : "no",
+            "Run Start Time" : "13:27:54",
+            "Run Time" : "09s",
+            "Exe Run Time" : "09s",
+            "Memory Usage" : "-",
+            "Up-to-date (run skipped)" : "no"
+         }
+      }
+   }
+}
+}

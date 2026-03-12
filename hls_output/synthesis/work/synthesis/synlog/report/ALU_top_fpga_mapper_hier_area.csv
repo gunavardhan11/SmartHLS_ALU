@@ -1,0 +1,10 @@
+
+. Module name, SLE, CFG, ARI1, BUFFER, MACC_PA, RAM1K20, RAM64X12, GLOBAL, IO
+. ALU_top, 67, 106, 70, 0, 3, 0, 0, 1, 0
+.	. ALU_ALU, 67, 106, 70, 0, 3, 0, 0, 0, 0
+.	.	. ALU_legup_mult_15s_17s_32s_1s_UNSIGNED_0s, 0, 1, 0, 0, 1, 0, 0, 0, 0
+.	.	.	. ALU_legup_mult_pipelined_15s_17s_32s_1s_UNSIGNED_0s_1s, 0, 1, 0, 0, 1, 0, 0, 0, 0
+.	.	. ALU_legup_mult_17s_15s_32s_1s_UNSIGNED_0s, 0, 0, 0, 0, 1, 0, 0, 0, 0
+.	.	.	. ALU_legup_mult_pipelined_17s_15s_32s_1s_UNSIGNED_0s_1s, 0, 0, 0, 0, 1, 0, 0, 0, 0
+.	.	. ALU_legup_mult_17s_17s_34s_1s_UNSIGNED_0s, 0, 0, 0, 0, 1, 0, 0, 0, 0
+.	.	.	. ALU_legup_mult_pipelined_17s_17s_34s_1s_UNSIGNED_0s_1s, 0, 0, 0, 0, 1, 0, 0, 0, 0

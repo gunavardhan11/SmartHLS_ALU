@@ -1,0 +1,110 @@
+// ----------------------------------------------------------------------------
+// Smart High-Level Synthesis Tool Version 2025.1
+// Copyright (c) 2015-2025 Microchip Technology Inc. All Rights Reserved.
+// For support, please visit https://onlinedocs.microchip.com/v2/keyword-lookup?keyword=techsupport&redirect=true&version=latest.
+// Date: Fri Feb  6 13:25:58 2026
+// ----------------------------------------------------------------------------
+Found Loop: Loop at depth 1 containing: %BB_2<header><latch><exiting>
+
+Label: for_loop_alu_cpp_24_5
+ID: _Z3ALUPiS_P9ALUResult_BB_2
+Trip count: 100
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Scheduled.
+MII = 1
+II = 1
+Final Pipeline Schedule:
+Total pipeline stages: 3
+Stage: 0
+Time: 0 Stage: 0 instr:   %phi = phi i32 [ 0, %BB_0 ], [ %add19, %BB_2 ], !MSB !2392, !LSB !2390, !ExtendFrom !2392, !legup.induction_variable !2393, !legup.induction_start !2390, !legup.induction_step !2393
+Time: 0 Stage: 0 instr:   %addr = getelementptr i32, i32* %a, i32 %phi, !MSB !2389, !LSB !2390, !ExtendFrom !2389
+Time: 0 Stage: 0 instr:   %load = load i32, i32* %addr, align 4, !dbg !2394, !tbaa !2397, !MSB !2401, !LSB !2390, !ExtendFrom !2401
+Time: 0 Stage: 0 instr:   %addr3 = getelementptr i32, i32* %b, i32 %phi, !MSB !2389, !LSB !2390, !ExtendFrom !2389
+Time: 0 Stage: 0 instr:   %load4 = load i32, i32* %addr3, align 4, !dbg !2404, !tbaa !2397, !MSB !2401, !LSB !2390, !ExtendFrom !2401
+Time: 0 Stage: 0 instr:   %addr18 = getelementptr i64, i64* %result, i32 %phi, !MSB !2389, !LSB !2390, !ExtendFrom !2389
+Time: 0 Stage: 0 instr:   %add19 = add nuw nsw i32 %phi, 1, !dbg !2412, !MSB !2392, !LSB !2390, !ExtendFrom !2392
+Time: 0 Stage: 0 instr:   %icmp = icmp eq i32 %add19, 100, !dbg !2413, !MSB !2390, !LSB !2390, !ExtendFrom !2390
+Time: 0 Stage: 0 instr:   br i1 %icmp, label %BB_1, label %BB_2, !dbg !2388, !llvm.loop !2414, !MSB !2389, !LSB !2390, !ExtendFrom !2389, !legup.maxTripCount !2420, !legup.tripCount !2420
+Stage: 1
+Time: 1 Stage: 1 instr:   %bit_select1 = call i15 @hls_bit_select_15_32(i32 %load, i64 31, i64 17), !dbg !2394, !MSB !2402, !LSB !2390, !ExtendFrom !2402
+Time: 1 Stage: 1 instr:   %bit_select2 = call i17 @hls_bit_select_17_32(i32 %load, i64 16, i64 0), !dbg !2394, !MSB !2403, !LSB !2390, !ExtendFrom !2403
+Time: 1 Stage: 1 instr:   %bit_select5 = call i15 @hls_bit_select_15_32(i32 %load4, i64 31, i64 17), !dbg !2404, !MSB !2402, !LSB !2390, !ExtendFrom !2402
+Time: 1 Stage: 1 instr:   %bit_select6 = call i17 @hls_bit_select_17_32(i32 %load4, i64 16, i64 0), !dbg !2404, !MSB !2403, !LSB !2390, !ExtendFrom !2403
+Time: 1 Stage: 1 instr:   %add = add nsw i32 %load4, %load, !dbg !2405, !MSB !2401, !LSB !2390, !ExtendFrom !2401
+Time: 1 Stage: 1 instr:   %bit_concat7 = call i32 @hls_bit_concat_17_15(i17 0, i64 17, i15 %bit_select5, i64 15), !dbg !2406, !MSB !2402, !LSB !2390, !ExtendFrom !2402
+Time: 1 Stage: 1 instr:   %bit_concat8 = call i32 @hls_bit_concat_17_15(i17 0, i64 17, i15 %bit_select1, i64 15), !dbg !2406, !MSB !2402, !LSB !2390, !ExtendFrom !2402
+Time: 1 Stage: 1 instr:   %bit_concat9 = call i32 @hls_bit_concat_15_17(i15 0, i64 15, i17 %bit_select6, i64 17), !dbg !2406, !MSB !2403, !LSB !2390, !ExtendFrom !2403
+Time: 1 Stage: 1 instr:   %bit_concat10 = call i32 @hls_bit_concat_15_17(i15 0, i64 15, i17 %bit_select2, i64 17), !dbg !2406, !MSB !2403, !LSB !2390, !ExtendFrom !2403
+Time: 1 Stage: 1 instr:   %mul = mul i32 %bit_concat9, %bit_concat10, !dbg !2406, !MSB !2401, !LSB !2390, !ExtendFrom !2401
+Time: 1 Stage: 1 instr:   %mul11 = mul nuw i32 %bit_concat9, %bit_concat8, !dbg !2406, !MSB !2401, !LSB !2390, !ExtendFrom !2401
+Time: 1 Stage: 1 instr:   %mul12 = mul nuw i32 %bit_concat7, %bit_concat10, !dbg !2406, !MSB !2401, !LSB !2390, !ExtendFrom !2401
+Stage: 2
+Time: 2 Stage: 2 instr:   %bit_select = call i15 @hls_bit_select_15_32(i32 %mul11, i64 14, i64 0), !dbg !2406, !MSB !2402, !LSB !2390, !ExtendFrom !2402
+Time: 2 Stage: 2 instr:   %bit_select13 = call i15 @hls_bit_select_15_32(i32 %mul12, i64 14, i64 0), !dbg !2406, !MSB !2402, !LSB !2390, !ExtendFrom !2402
+Time: 2 Stage: 2 instr:   %bit_concat14 = call i32 @hls_bit_concat_15_17(i15 %bit_select13, i64 15, i17 0, i64 17), !dbg !2406, !MSB !2401, !LSB !2407, !ExtendFrom !2401
+Time: 2 Stage: 2 instr:   %add15 = add i32 %bit_concat14, %mul, !dbg !2406, !MSB !2401, !LSB !2390, !ExtendFrom !2401
+Time: 2 Stage: 2 instr:   %bit_concat16 = call i32 @hls_bit_concat_15_17(i15 %bit_select, i64 15, i17 0, i64 17), !dbg !2406, !MSB !2401, !LSB !2407, !ExtendFrom !2401
+Time: 2 Stage: 2 instr:   %add17 = add i32 %bit_concat16, %add15, !dbg !2406, !MSB !2401, !LSB !2390, !ExtendFrom !2401
+Time: 2 Stage: 2 instr:   %bit_concat = call i64 @hls_bit_concat_32_32(i32 %add17, i64 32, i32 %add, i64 32), !MSB !2408, !LSB !2390, !ExtendFrom !2408
+Time: 2 Stage: 2 instr:   store i64 %bit_concat, i64* %addr18, align 4, !dbg !2409, !tbaa !2410, !MSB !2389, !LSB !2390, !ExtendFrom !2389
+
+
+Pipeline Table:
+Total pipeline stages: 3
+Stage:        0              1              2
+   II:        0     |        0     |        0
+ Time:        0     |        1     |        2
+           %phi           %phi           %phi
+          %addr          %addr          %addr
+          %load          %load          %load
+              -   %bit_select1   %bit_select1
+              -   %bit_select2   %bit_select2
+         %addr3         %addr3         %addr3
+         %load4         %load4         %load4
+              -   %bit_select5   %bit_select5
+              -   %bit_select6   %bit_select6
+              -           %add           %add
+              -   %bit_concat7   %bit_concat7
+              -   %bit_concat8   %bit_concat8
+              -   %bit_concat9   %bit_concat9
+              -%bit_concat1...%bit_concat1...
+              -           %mul           %mul
+              -         %mul11         %mul11
+              -              -    %bit_select
+              -         %mul12         %mul12
+              -              -%bit_select1...
+              -              -%bit_concat1...
+              -              -         %add15
+              -              -%bit_concat1...
+              -              -         %add17
+        %addr18        %addr18        %addr18
+              -              -    %bit_concat
+              -              -       <badref>
+         %add19         %add19         %add19
+          %icmp          %icmp          %icmp
+       <badref>       <badref>       <badref>
+

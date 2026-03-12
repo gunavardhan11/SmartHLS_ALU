@@ -1,0 +1,11 @@
+digraph {
+Node0x8003e7600[label="ALU_inst", shape="box"];
+Node0x8003fd6d0[label="ALU_top_inst_inst", shape="box"];
+Node0x8003fd6d0 -> Node0x8003e7600;
+Node0x8003fdbc0[label="a_inst", style=filled, color="lightblue"];
+Node0x8003e7600 -> Node0x8003fdbc0;
+Node0x8003fea70[label="b_inst", style=filled, color="lightblue"];
+Node0x8003e7600 -> Node0x8003fea70;
+Node0x8003ff620[label="result_inst", style=filled, color="lightblue"];
+Node0x8003e7600 -> Node0x8003ff620;
+}

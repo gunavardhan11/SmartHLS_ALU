@@ -1,0 +1,7 @@
+C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\bin64\syn_nfilter.exe  -link  -top  ALU_top  -multisrs  C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\synwork\ALU_top_comp.srs  -osyn  C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\synwork\ALU_top_mult.srs  -log  C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\synlog\ALU_top_multi_srs_gen.srr 
+relcom:..\..\..\..\..\..\..\..\..\Libero_2025p1\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\bin64\syn_nfilter.exe -link -top ALU_top -multisrs ..\synwork\ALU_top_comp.srs -osyn ..\synwork\ALU_top_mult.srs -log ..\synlog\ALU_top_multi_srs_gen.srr
+rc:0 success:1 runtime:0
+file:..\synwork\alu_top_comp.srs|io:i|time:1770364667|size:14918|exec:0|csum:CEA3D263B184C486C835CD5B7A693E70
+file:..\synwork\alu_top_mult.srs|io:o|time:1770364669|size:3507|exec:0|csum:
+file:..\synlog\alu_top_multi_srs_gen.srr|io:o|time:1770364669|size:1092|exec:0|csum:
+file:..\..\..\..\..\..\..\..\..\libero_2025p1\libero_soc_2025.1\libero_soc\synplify_pro\bin64\syn_nfilter.exe|io:i|time:1745943928|size:10549248|exec:1|csum:0E24E2994826988AAC59CDBFBC24908C

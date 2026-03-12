@@ -1,0 +1,114 @@
+Selecting top level module ALU_top
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":919:7:919:20|Synthesizing module ALU_legup_mult in library work.
+
+	widtha=32'b00000000000000000000000000010001
+	widthb=32'b00000000000000000000000000010001
+	widthp=32'b00000000000000000000000000100010
+	pipeline=32'b00000000000000000000000000000001
+	representation=64'b0101010101001110010100110100100101000111010011100100010101000100
+	pipeline_stallable=32'b00000000000000000000000000000000
+   Generated name = ALU_legup_mult_17s_17s_34s_1s_UNSIGNED_0s
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":1053:7:1053:30|Synthesizing module ALU_legup_mult_pipelined in library work.
+
+	widtha=32'b00000000000000000000000000010001
+	widthb=32'b00000000000000000000000000010001
+	widthp=32'b00000000000000000000000000100010
+	pipeline=32'b00000000000000000000000000000001
+	representation=64'b0101010101001110010100110100100101000111010011100100010101000100
+	num_input_pipelines=32'b00000000000000000000000000000000
+	num_output_pipelines=32'b00000000000000000000000000000001
+   Generated name = ALU_legup_mult_pipelined_17s_17s_34s_1s_UNSIGNED_0s_1s
+Running optimization stage 1 on ALU_legup_mult_pipelined_17s_17s_34s_1s_UNSIGNED_0s_1s .......
+Finished optimization stage 1 on ALU_legup_mult_pipelined_17s_17s_34s_1s_UNSIGNED_0s_1s (CPU Time 0h:00m:00s, Memory Used current: 108MB peak: 109MB)
+Running optimization stage 1 on ALU_legup_mult_17s_17s_34s_1s_UNSIGNED_0s .......
+Finished optimization stage 1 on ALU_legup_mult_17s_17s_34s_1s_UNSIGNED_0s (CPU Time 0h:00m:00s, Memory Used current: 108MB peak: 109MB)
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":919:7:919:20|Synthesizing module ALU_legup_mult in library work.
+
+	widtha=32'b00000000000000000000000000010001
+	widthb=32'b00000000000000000000000000001111
+	widthp=32'b00000000000000000000000000100000
+	pipeline=32'b00000000000000000000000000000001
+	representation=64'b0101010101001110010100110100100101000111010011100100010101000100
+	pipeline_stallable=32'b00000000000000000000000000000000
+   Generated name = ALU_legup_mult_17s_15s_32s_1s_UNSIGNED_0s
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":1053:7:1053:30|Synthesizing module ALU_legup_mult_pipelined in library work.
+
+	widtha=32'b00000000000000000000000000010001
+	widthb=32'b00000000000000000000000000001111
+	widthp=32'b00000000000000000000000000100000
+	pipeline=32'b00000000000000000000000000000001
+	representation=64'b0101010101001110010100110100100101000111010011100100010101000100
+	num_input_pipelines=32'b00000000000000000000000000000000
+	num_output_pipelines=32'b00000000000000000000000000000001
+   Generated name = ALU_legup_mult_pipelined_17s_15s_32s_1s_UNSIGNED_0s_1s
+Running optimization stage 1 on ALU_legup_mult_pipelined_17s_15s_32s_1s_UNSIGNED_0s_1s .......
+Finished optimization stage 1 on ALU_legup_mult_pipelined_17s_15s_32s_1s_UNSIGNED_0s_1s (CPU Time 0h:00m:00s, Memory Used current: 108MB peak: 109MB)
+Running optimization stage 1 on ALU_legup_mult_17s_15s_32s_1s_UNSIGNED_0s .......
+Finished optimization stage 1 on ALU_legup_mult_17s_15s_32s_1s_UNSIGNED_0s (CPU Time 0h:00m:00s, Memory Used current: 112MB peak: 113MB)
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":919:7:919:20|Synthesizing module ALU_legup_mult in library work.
+
+	widtha=32'b00000000000000000000000000001111
+	widthb=32'b00000000000000000000000000010001
+	widthp=32'b00000000000000000000000000100000
+	pipeline=32'b00000000000000000000000000000001
+	representation=64'b0101010101001110010100110100100101000111010011100100010101000100
+	pipeline_stallable=32'b00000000000000000000000000000000
+   Generated name = ALU_legup_mult_15s_17s_32s_1s_UNSIGNED_0s
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":1053:7:1053:30|Synthesizing module ALU_legup_mult_pipelined in library work.
+
+	widtha=32'b00000000000000000000000000001111
+	widthb=32'b00000000000000000000000000010001
+	widthp=32'b00000000000000000000000000100000
+	pipeline=32'b00000000000000000000000000000001
+	representation=64'b0101010101001110010100110100100101000111010011100100010101000100
+	num_input_pipelines=32'b00000000000000000000000000000000
+	num_output_pipelines=32'b00000000000000000000000000000001
+   Generated name = ALU_legup_mult_pipelined_15s_17s_32s_1s_UNSIGNED_0s_1s
+Running optimization stage 1 on ALU_legup_mult_pipelined_15s_17s_32s_1s_UNSIGNED_0s_1s .......
+Finished optimization stage 1 on ALU_legup_mult_pipelined_15s_17s_32s_1s_UNSIGNED_0s_1s (CPU Time 0h:00m:00s, Memory Used current: 112MB peak: 113MB)
+Running optimization stage 1 on ALU_legup_mult_15s_17s_32s_1s_UNSIGNED_0s .......
+Finished optimization stage 1 on ALU_legup_mult_15s_17s_32s_1s_UNSIGNED_0s (CPU Time 0h:00m:00s, Memory Used current: 112MB peak: 113MB)
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":254:7:254:13|Synthesizing module ALU_ALU in library work.
+Running optimization stage 1 on ALU_ALU .......
+@W: CL271 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":635:0:635:5|Pruning unused bits 31 to 10 of ALU_BB_2_addr18_reg_stage2[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":635:0:635:5|Pruning unused bits 2 to 0 of ALU_BB_2_addr18_reg_stage2[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":630:0:630:5|Pruning unused bits 31 to 10 of ALU_BB_2_addr18_reg_stage1[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL271 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":630:0:630:5|Pruning unused bits 2 to 0 of ALU_BB_2_addr18_reg_stage1[31:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@N: CL189 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":613:0:613:5|Register bit for_loop_alu_cpp_24_5_II_counter is always 1.
+Finished optimization stage 1 on ALU_ALU (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 116MB)
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":20:7:20:13|Synthesizing module ALU_top in library work.
+Running optimization stage 1 on ALU_top .......
+@W: CL169 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":179:0:179:5|Pruning unused register ALU_inst_finish_reg. Make sure that there are no unused intermediate registers.
+Finished optimization stage 1 on ALU_top (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 116MB)
+Running optimization stage 2 on ALU_top .......
+Finished optimization stage 2 on ALU_top (CPU Time 0h:00m:00s, Memory Used current: 113MB peak: 116MB)
+Running optimization stage 2 on ALU_ALU .......
+@N: CL201 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":472:0:472:5|Trying to extract state machine for register cur_state.
+Extracted state machine for register cur_state
+State machine has 3 reachable states with original encodings of:
+   00
+   01
+   10
+@N: CL159 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":303:13:303:25|Input a_read_data_b is unused.
+@N: CL159 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":310:13:310:25|Input b_read_data_b is unused.
+@N: CL159 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":316:13:316:30|Input result_read_data_a is unused.
+@N: CL159 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":321:13:321:30|Input result_read_data_b is unused.
+Finished optimization stage 2 on ALU_ALU (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 116MB)
+Running optimization stage 2 on ALU_legup_mult_pipelined_15s_17s_32s_1s_UNSIGNED_0s_1s .......
+Finished optimization stage 2 on ALU_legup_mult_pipelined_15s_17s_32s_1s_UNSIGNED_0s_1s (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 116MB)
+Running optimization stage 2 on ALU_legup_mult_15s_17s_32s_1s_UNSIGNED_0s .......
+Finished optimization stage 2 on ALU_legup_mult_15s_17s_32s_1s_UNSIGNED_0s (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 116MB)
+Running optimization stage 2 on ALU_legup_mult_pipelined_17s_15s_32s_1s_UNSIGNED_0s_1s .......
+Finished optimization stage 2 on ALU_legup_mult_pipelined_17s_15s_32s_1s_UNSIGNED_0s_1s (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 116MB)
+Running optimization stage 2 on ALU_legup_mult_17s_15s_32s_1s_UNSIGNED_0s .......
+Finished optimization stage 2 on ALU_legup_mult_17s_15s_32s_1s_UNSIGNED_0s (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 116MB)
+Running optimization stage 2 on ALU_legup_mult_pipelined_17s_17s_34s_1s_UNSIGNED_0s_1s .......
+Finished optimization stage 2 on ALU_legup_mult_pipelined_17s_17s_34s_1s_UNSIGNED_0s_1s (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 116MB)
+Running optimization stage 2 on ALU_legup_mult_17s_17s_34s_1s_UNSIGNED_0s .......
+Finished optimization stage 2 on ALU_legup_mult_17s_17s_34s_1s_UNSIGNED_0s (CPU Time 0h:00m:00s, Memory Used current: 114MB peak: 116MB)
+
+For a summary of runtime per design unit, please see file:
+==========================================================
+@L: C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\synthesis\work\synthesis\synwork\layer0.duruntime
+
+

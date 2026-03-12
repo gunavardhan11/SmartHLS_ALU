@@ -1,0 +1,21 @@
+Runtime Summary:
+================
+
+	The following design units have negligible CPU times:
+	=====================================================
+		* Library: work, DesignUnit: ALU_top
+			Hardware Generation Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: ALU_ALU
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: ALU_legup_mult_pipelined_15s_17s_32s_1s_UNSIGNED_0s_1s
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: ALU_legup_mult_15s_17s_32s_1s_UNSIGNED_0s
+			Hardware Generation Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: ALU_legup_mult_pipelined_17s_15s_32s_1s_UNSIGNED_0s_1s
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: ALU_legup_mult_17s_15s_32s_1s_UNSIGNED_0s
+			Hardware Generation Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: ALU_legup_mult_pipelined_17s_17s_34s_1s_UNSIGNED_0s_1s
+			Hardware Generation Phase, Initial Cleanup Phase, Optimization Phase: Negligible CPU time
+		* Library: work, DesignUnit: ALU_legup_mult_17s_17s_34s_1s_UNSIGNED_0s
+			Hardware Generation Phase, Optimization Phase: Negligible CPU time

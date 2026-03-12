@@ -1,0 +1,9 @@
+BEGIN 1:cosim_ram_dual_port_regular:fast:work
+    ram.ram :  1:ALU_top_tb:fast:work
+END 
+BEGIN 1:ALU_top_tb:fast:work
+    finished :  1:cosim_tb:fast:work
+END 
+BEGIN 1:cosim_ram_dual_port_regular:fast__1:work
+    ram.ram :  1:ALU_top_tb:fast:work
+END 

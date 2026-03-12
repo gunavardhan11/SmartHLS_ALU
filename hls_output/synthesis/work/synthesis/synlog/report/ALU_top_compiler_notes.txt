@@ -1,0 +1,20 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+@N: CG347 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":482:30:482:42|Read a parallel_case directive.
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":919:7:919:20|Synthesizing module ALU_legup_mult in library work.
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":1053:7:1053:30|Synthesizing module ALU_legup_mult_pipelined in library work.
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":919:7:919:20|Synthesizing module ALU_legup_mult in library work.
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":1053:7:1053:30|Synthesizing module ALU_legup_mult_pipelined in library work.
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":919:7:919:20|Synthesizing module ALU_legup_mult in library work.
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":1053:7:1053:30|Synthesizing module ALU_legup_mult_pipelined in library work.
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":254:7:254:13|Synthesizing module ALU_ALU in library work.
+@N: CL189 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":613:0:613:5|Register bit for_loop_alu_cpp_24_5_II_counter is always 1.
+@N: CG364 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":20:7:20:13|Synthesizing module ALU_top in library work.
+@N: CL201 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":472:0:472:5|Trying to extract state machine for register cur_state.
+@N: CL159 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":303:13:303:25|Input a_read_data_b is unused.
+@N: CL159 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":310:13:310:25|Input b_read_data_b is unused.
+@N: CL159 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":316:13:316:30|Input result_read_data_a is unused.
+@N: CL159 :"C:\Users\I77500\HLS_Pedro\tests\ALU\work\hls_output\rtl\work_ALU.v":321:13:321:30|Input result_read_data_b is unused.
+@N|Running in 64-bit mode
+

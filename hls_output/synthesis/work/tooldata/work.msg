@@ -1,0 +1,1 @@
+HelpInfo,C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\lib\html,fpgahelp.qhc,synerrmsg.mp,C:\Users\I77500\Libero_2025p1\Libero_SoC_2025.1\Libero_SoC\Synplify_Pro\bin\assistant

@@ -1,0 +1,10 @@
+@P:  Worst Slack : 4.873
+@P:  clk - Estimated Frequency : 195.1 MHz
+@P:  clk - Requested Frequency : 100.0 MHz
+@P:  clk - Estimated Period : 5.127
+@P:  clk - Requested Period : 10.000
+@P:  clk - Slack : 4.873
+@P: ALU_top Part : mpf300tfcg1152-1
+@P: ALU_top Register bits  : 67 
+@P: ALU_top DSP Blocks  : 3
+@P:  CPU Time : 0h:00m:07s
